@@ -3,6 +3,7 @@
 Traducción no oficial al castellano de **Vampir: Kyuuketsuki Densetsu** (PlayStation, Artdink 1999).
 
 - Traducción al español: **Glutenkill**
+- Versión: **1.0**
 - Basada en la traducción inglesa v0.6.1 de Retro Trans (licencia MIT, ver `LICENSE` y `README_original_en.md`).
 
 
@@ -26,6 +27,10 @@ Este repositorio no incluye ninguna ROM ni imagen del juego.
 ## Pendiente
 
 - Nada de texto: falta una partida completa de prueba (resto de Calstatt, Londres y finales).
+
+## Cambios
+
+Ver [CAMBIOS.md](CAMBIOS.md). Vídeo de presentación en `video/`.
 
 ## Estructura
 
