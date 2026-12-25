@@ -1,0 +1,6 @@
+work/output/
+work/source/
+*.bin
+*.cue
+*.iso
+__pycache__/
