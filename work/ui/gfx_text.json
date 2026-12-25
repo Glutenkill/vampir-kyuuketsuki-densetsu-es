@@ -77,13 +77,13 @@
   "file": "DC/DD3.DAT",
   "off": "0x3568",
   "kind": "strip",
-  "text": "Busque en todo el mundo, mi amor se fue."
+  "text": "Aunque recorra el mundo, mi amor se fue."
  },
  {
   "file": "DC/DD3.DAT",
   "off": "0x4728",
   "kind": "strip",
-  "text": "Busque en todo el mundo, nada supera este amor."
+  "text": "Aunque recorra el mundo, nada supera este amor."
  },
  {
   "file": "DC/DED.DAT",
@@ -107,13 +107,13 @@
   "file": "DC/DED.DAT",
   "off": "0x3568",
   "kind": "strip",
-  "text": "Busque en todo el mundo, mi amor se fue."
+  "text": "Aunque recorra el mundo, mi amor se fue."
  },
  {
   "file": "DC/DED.DAT",
   "off": "0x4728",
   "kind": "strip",
-  "text": "Busque en todo el mundo, nada supera este amor."
+  "text": "Aunque recorra el mundo, nada supera este amor."
  },
  {
   "file": "DC/LDN.DAT",
@@ -137,7 +137,7 @@
   "file": "DC/LDN.DAT",
   "off": "0x2919c",
   "kind": "strip",
-  "text": "Busque en todo el mundo, mi amor se fue."
+  "text": "Aunque recorra el mundo, mi amor se fue."
  },
  {
   "file": "DC/OPN.DAT",
@@ -153,7 +153,7 @@
   "kind": "subtitle",
   "text": "La leyenda del vampiro",
   "box": [
-   40,
+   18,
    70,
    168,
    20
@@ -163,7 +163,7 @@
    {
     "text": "Traducción al español: Glutenkill",
     "box": [
-     40,
+     18,
      90,
      168,
      12
