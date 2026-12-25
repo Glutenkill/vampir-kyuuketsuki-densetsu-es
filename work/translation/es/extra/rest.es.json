@@ -320,10 +320,6 @@
   "es": "Casa Stanberg"
  },
  {
-  "id": "SLPS_019.32@72AB0",
-  "es": "Stanberg Servants' Room"
- },
- {
   "id": "SLPS_019.32@72ACC",
   "es": "Almacén naval"
  },
@@ -1042,5 +1038,9 @@
  {
   "id": "MCX.BIN@9E0",
   "es": "FASE"
+ },
+ {
+  "id": "SLPS_019.32@72AB0",
+  "es": "Criados de Stanberg"
  }
 ]

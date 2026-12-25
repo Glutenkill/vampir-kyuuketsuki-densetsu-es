@@ -25,7 +25,7 @@ Este repositorio no incluye ninguna ROM ni imagen del juego.
 
 ## Pendiente
 
-- «Subord» y «Stanberg Servants' Room» (sin espacio en el ejecutable).
+- Nada de texto: falta una partida completa de prueba (resto de Calstatt, Londres y finales).
 
 ## Estructura
 
