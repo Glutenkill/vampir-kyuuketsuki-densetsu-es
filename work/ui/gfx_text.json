@@ -201,5 +201,29 @@
    "©1999 ARTDINK. Traducción: Glutenkill"
   ],
   "text": "(roles)"
+ },
+ {
+  "file": "DC/OPN.DAT",
+  "off": "0x49b58",
+  "kind": "strip",
+  "text": "PULSA START",
+  "font": "/usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf",
+  "size": 13
+ },
+ {
+  "file": "DC/OPN.DAT",
+  "off": "0x49ed8",
+  "kind": "strip",
+  "text": "EMPEZAR",
+  "font": "/usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf",
+  "size": 13
+ },
+ {
+  "file": "DC/OPN.DAT",
+  "off": "0x4a1d8",
+  "kind": "strip",
+  "text": "CONTINUAR",
+  "font": "/usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf",
+  "size": 13
  }
 ]

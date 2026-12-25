@@ -25,7 +25,6 @@ Este repositorio no incluye ninguna ROM ni imagen del juego.
 
 ## Pendiente
 
-- Carteles gráficos «Go to the Medoekia» y «New Game / Load Game».
 - «Subord» y «Stanberg Servants' Room» (sin espacio en el ejecutable).
 
 ## Estructura
