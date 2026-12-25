@@ -13,6 +13,7 @@ Traducción no oficial al castellano de **Vampir: Kyuuketsuki Densetsu** (PlaySt
 | ![Historia](capturas/07-historia.png) | ![Medoekia](capturas/10-medoekia.png) |
 | ![Mapa](capturas/12-mapa.png) | ![Pausa](capturas/13-pausa.png) |
 | ![Opciones](capturas/14-opciones.png) | ![Mapa del pueblo](capturas/15-mapa-pueblo.png) |
+| ![Vídeo de la intro](capturas/16-intro-titulo.png) | |
 
 ## Cómo aplicar el parche
 
@@ -24,7 +25,6 @@ Este repositorio no incluye ninguna ROM ni imagen del juego.
 
 ## Pendiente
 
-- Título japonés dentro del vídeo de la intro.
 - Carteles gráficos «Go to the Medoekia» y «New Game / Load Game».
 - «Subord» y «Stanberg Servants' Room» (sin espacio en el ejecutable).
 

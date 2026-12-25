@@ -1,0 +1,5 @@
+Vídeo de la intro (OP.STR): título y cargos de los créditos en castellano.
+1. Extraer fotogramas con jPSXdec:  java -jar jpsxdec.jar -x vamp.idx -i 4 -vf png -dir /tmp/vid/frames
+2. python3 run.py   (genera /tmp/vid/new/*.png y /tmp/vid/replace.xml)
+3. Sobre el BIN ya compilado: java -jar jpsxdec.jar -f out.bin -x out.idx ; java -jar jpsxdec.jar -x out.idx -i 4 -replaceframes replace.xml
+Fuentes: Pirata One (OFL) y Liberation Serif.
