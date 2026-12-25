@@ -5,6 +5,15 @@ Traducción no oficial al castellano de **Vampir: Kyuuketsuki Densetsu** (PlaySt
 - Traducción al español: **Glutenkill**
 - Basada en la traducción inglesa v0.6.1 de Retro Trans (licencia MIT, ver `LICENSE` y `README_original_en.md`).
 
+
+| | |
+|---|---|
+| ![Portada](capturas/01-portada.png) | ![Intro](capturas/02-intro.png) |
+| ![Nombre](capturas/04-nombre.png) | ![Ragash](capturas/06-ragash.png) |
+| ![Historia](capturas/07-historia.png) | ![Medoekia](capturas/10-medoekia.png) |
+| ![Mapa](capturas/12-mapa.png) | ![Pausa](capturas/13-pausa.png) |
+| ![Opciones](capturas/14-opciones.png) | ![Mapa del pueblo](capturas/15-mapa-pueblo.png) |
+
 ## Cómo aplicar el parche
 
 1. Consigue tu propia copia del juego japonés: `Vampir - Kyuuketsuki Densetsu (Japan)` (Track 1, Track 2 y .cue).
