@@ -1,0 +1,322 @@
+[
+ {
+  "id": "MCX.BIN@84",
+  "es": "Vacía"
+ },
+ {
+  "id": "MCX.BIN@70",
+  "es": "Otros datos de juego"
+ },
+ {
+  "id": "MCX.BIN@60",
+  "es": "Christopher"
+ },
+ {
+  "id": "MCX.BIN@54",
+  "es": "Duran"
+ },
+ {
+  "id": "MCX.BIN@48",
+  "es": "Fase "
+ },
+ {
+  "id": "MCX.BIN@44",
+  "es": "1"
+ },
+ {
+  "id": "MCX.BIN@40",
+  "es": "2"
+ },
+ {
+  "id": "MCX.BIN@3C",
+  "es": "3"
+ },
+ {
+  "id": "MCX.BIN@38",
+  "es": "Día"
+ },
+ {
+  "id": "MCX.BIN@34",
+  "es": "Mañana"
+ },
+ {
+  "id": "MCX.BIN@30",
+  "es": "Tarde"
+ },
+ {
+  "id": "MCX.BIN@24",
+  "es": "Inicio"
+ },
+ {
+  "id": "MCX.BIN@1C",
+  "es": "Fin"
+ },
+ {
+  "id": "MCX.BIN@8",
+  "es": "Sin datos"
+ },
+ {
+  "id": "MCX.BIN@4",
+  "es": ":"
+ },
+ {
+  "id": "MCX.BIN@DC",
+  "es": "0"
+ },
+ {
+  "id": "MCX.BIN@D8",
+  "es": "4"
+ },
+ {
+  "id": "MCX.BIN@D4",
+  "es": "5"
+ },
+ {
+  "id": "MCX.BIN@D0",
+  "es": "6"
+ },
+ {
+  "id": "MCX.BIN@CC",
+  "es": "7"
+ },
+ {
+  "id": "MCX.BIN@C8",
+  "es": "8"
+ },
+ {
+  "id": "MCX.BIN@C4",
+  "es": "9"
+ },
+ {
+  "id": "MCX.BIN@BC",
+  "es": "10"
+ },
+ {
+  "id": "MCX.BIN@B4",
+  "es": "11"
+ },
+ {
+  "id": "MCX.BIN@AC",
+  "es": "12"
+ },
+ {
+  "id": "MCX.BIN@A4",
+  "es": "13"
+ },
+ {
+  "id": "MCX.BIN@9C",
+  "es": "14"
+ },
+ {
+  "id": "MCX.BIN@94",
+  "es": "15"
+ },
+ {
+  "id": "MCX.BIN@8C",
+  "es": "16"
+ },
+ {
+  "id": "MCX.BIN@140",
+  "es": "Ranura 1"
+ },
+ {
+  "id": "MCX.BIN@128",
+  "es": "Ranura 2"
+ },
+ {
+  "id": "MCX.BIN@120",
+  "es": "Cargar"
+ },
+ {
+  "id": "MCX.BIN@118",
+  "es": "Guardar"
+ },
+ {
+  "id": "MCX.BIN@100",
+  "es": "Juntos con Rose"
+ },
+ {
+  "id": "MCX.BIN@F8",
+  "es": "Sí"
+ },
+ {
+  "id": "MCX.BIN@F0",
+  "es": "No"
+ },
+ {
+  "id": "MCX.BIN@E0",
+  "es": "Formatear"
+ },
+ {
+  "id": "MCX.BIN@884",
+  "es": "¿Sobrescribir los datos de arriba?"
+ },
+ {
+  "id": "MCX.BIN@858",
+  "es": "Selecciona una ranura de memoria."
+ },
+ {
+  "id": "MCX.BIN@824",
+  "es": "Selecciona los datos de Vampir a cargar."
+ },
+ {
+  "id": "MCX.BIN@800",
+  "es": "Selecciona dónde guardar."
+ },
+ {
+  "id": "MCX.BIN@158",
+  "es": "¿Seguro que quieres cancelar el guardado?"
+ },
+ {
+  "id": "MCX.BIN@180",
+  "es": "guardado. ¿Sobrescribirlo?"
+ },
+ {
+  "id": "MCX.BIN@1A8",
+  "es": "\"Juntos con Rose\" ya ha sido"
+ },
+ {
+  "id": "MCX.BIN@1D4",
+  "es": "¿Estás de acuerdo?"
+ },
+ {
+  "id": "MCX.BIN@1E8",
+  "es": "\"Juntos con Rose\" se guardará ahora."
+ },
+ {
+  "id": "MCX.BIN@210",
+  "es": "desde este menú."
+ },
+ {
+  "id": "MCX.BIN@254",
+  "es": "no se puede jugar sin una PocketStation."
+ },
+ {
+  "id": "MCX.BIN@284",
+  "es": "También puede guardarse en memoria, pero"
+ },
+ {
+  "id": "MCX.BIN@2B8",
+  "es": "para la PocketStation. Necesita 15 bloques."
+ },
+ {
+  "id": "MCX.BIN@2E8",
+  "es": "Aquí puedes guardar un juego hecho"
+ },
+ {
+  "id": "MCX.BIN@318",
+  "es": " bloques libres más."
+ },
+ {
+  "id": "MCX.BIN@32C",
+  "es": "Un nuevo guardado necesita "
+ },
+ {
+  "id": "MCX.BIN@348",
+  "es": "los datos no se pueden guardar."
+ },
+ {
+  "id": "MCX.BIN@35C",
+  "es": " bloques libres más, así que"
+ },
+ {
+  "id": "MCX.BIN@378",
+  "es": "Necesitas "
+ },
+ {
+  "id": "MCX.BIN@388",
+  "es": "Guardar requiere 15 bloques."
+ },
+ {
+  "id": "MCX.BIN@3B0",
+  "es": "Guardar requiere 2 bloques."
+ },
+ {
+  "id": "MCX.BIN@3D4",
+  "es": "Formateando..."
+ },
+ {
+  "id": "MCX.BIN@3EC",
+  "es": "el juego continuará."
+ },
+ {
+  "id": "MCX.BIN@400",
+  "es": "el juego se reanudará."
+ },
+ {
+  "id": "MCX.BIN@418",
+  "es": "Se ha extraído la tarjeta de memoria, así que"
+ },
+ {
+  "id": "MCX.BIN@438",
+  "es": "Se ha producido un error, así que"
+ },
+ {
+  "id": "MCX.BIN@450",
+  "es": " formateada. ¿Formatearla?"
+ },
+ {
+  "id": "MCX.BIN@480",
+  "es": "La tarjeta de memoria seleccionada no está "
+ },
+ {
+  "id": "MCX.BIN@4B0",
+  "es": "¿Guardar los datos?"
+ },
+ {
+  "id": "MCX.BIN@4D8",
+  "es": "¿Cargar los datos?"
+ },
+ {
+  "id": "MCX.BIN@500",
+  "es": "tarjeta de memoria."
+ },
+ {
+  "id": "MCX.BIN@510",
+  "es": "pulsa RESET, o inserta o extrae la"
+ },
+ {
+  "id": "MCX.BIN@53C",
+  "es": "Mientras se comprueba, no apagues,"
+ },
+ {
+  "id": "MCX.BIN@568",
+  "es": " el formateo no se completará bien."
+ },
+ {
+  "id": "MCX.BIN@58C",
+  "es": " pulsa RESET o extrae la tarjeta de memoria,"
+ },
+ {
+  "id": "MCX.BIN@5B8",
+  "es": "Si apagas la consola mientras formateas,"
+ },
+ {
+  "id": "MCX.BIN@5E4",
+  "es": "tus datos pueden corromperse."
+ },
+ {
+  "id": "MCX.BIN@608",
+  "es": "Si apagas la consola mientras guardas,"
+ },
+ {
+  "id": "MCX.BIN@634",
+  "es": "la carga no se completará bien."
+ },
+ {
+  "id": "MCX.BIN@654",
+  "es": "pulsa RESET o extrae la tarjeta de memoria,"
+ },
+ {
+  "id": "MCX.BIN@680",
+  "es": "Si apagas la consola mientras cargas,"
+ },
+ {
+  "id": "MCX.BIN@6AC",
+  "es": "Guardado completado con éxito."
+ },
+ {
+  "id": "MCX.BIN@6CC",
+  "es": "Carga completada con éxito."
+ }
+]

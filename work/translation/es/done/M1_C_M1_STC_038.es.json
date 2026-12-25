@@ -1,0 +1,322 @@
+[
+ {
+  "id": "M1#3040",
+  "es": "Aguante un poco más, ¿quiere?"
+ },
+ {
+  "id": "M1#3041",
+  "es": "Ahora mismo estoy preparando el local."
+ },
+ {
+  "id": "M1#3042",
+  "es": "Espere ahí, ¿quiere?"
+ },
+ {
+  "id": "M1#3043",
+  "es": "Todavía es muy temprano para abrir."
+ },
+ {
+  "id": "M1#3044",
+  "es": "Espere un poco más."
+ },
+ {
+  "id": "M1#3045",
+  "es": "No es habitual que un cliente llegue tan temprano."
+ },
+ {
+  "id": "M1#3046",
+  "es": "Oiga, "
+ },
+ {
+  "id": "M1#3047",
+  "es": ", ya casi abrimos, así que"
+ },
+ {
+  "id": "M1#3048",
+  "es": "aguante un poco, ¿de acuerdo?"
+ },
+ {
+  "id": "M1#3049",
+  "es": "Quizá debería abrir antes, entonces."
+ },
+ {
+  "id": "M1#3050",
+  "es": "Esta es la taberna Kaiser."
+ },
+ {
+  "id": "M1#3051",
+  "es": "No creo haberle visto antes por aquí, señor."
+ },
+ {
+  "id": "M1#3052",
+  "es": "¡Bienvenido! Perdone la espera."
+ },
+ {
+  "id": "M1#3053",
+  "es": "Adelante, pida lo que quiera."
+ },
+ {
+  "id": "M1#3054",
+  "es": "Parece que aguanta bien la bebida, señor."
+ },
+ {
+  "id": "M1#3055",
+  "es": "Nuestras bebidas son fuertes, pero diría que"
+ },
+ {
+  "id": "M1#3056",
+  "es": "puede beber todo lo que quiera."
+ },
+ {
+  "id": "M1#3057",
+  "es": "Vuelva cuando quiera."
+ },
+ {
+  "id": "M1#3058",
+  "es": "¿Es usted militar, señor?"
+ },
+ {
+  "id": "M1#3059",
+  "es": "No, no lo soy. ¿Tengo pinta de militar?"
+ },
+ {
+  "id": "M1#3060",
+  "es": "No, no la tiene."
+ },
+ {
+  "id": "M1#3061",
+  "es": "Es que la mayoría de los clientes de aquí son"
+ },
+ {
+  "id": "M1#3062",
+  "es": "hombres de la marina. Pensé que quizá"
+ },
+ {
+  "id": "M1#3063",
+  "es": "lo era usted."
+ },
+ {
+  "id": "M1#3064",
+  "es": "Eso sí, mientras sea cliente,"
+ },
+ {
+  "id": "M1#3065",
+  "es": "para mí cualquiera está bien."
+ },
+ {
+  "id": "M1#3066",
+  "es": "Por cierto, "
+ },
+ {
+  "id": "M1#3067",
+  "es": ", ¿ha oído este rumor?"
+ },
+ {
+  "id": "M1#3068",
+  "es": "Hay muchos almacenes por aquí, ¿verdad?"
+ },
+ {
+  "id": "M1#3069",
+  "es": "Dicen que un ladrón anda detrás de"
+ },
+ {
+  "id": "M1#3070",
+  "es": "la carga de esos almacenes."
+ },
+ {
+  "id": "M1#3071",
+  "es": "Un ladrón."
+ },
+ {
+  "id": "M1#3072",
+  "es": "Gran parte de la carga que acaba allí"
+ },
+ {
+  "id": "M1#3073",
+  "es": "es de artículos raros. Quizá por eso."
+ },
+ {
+  "id": "M1#3074",
+  "es": "El otro día le hablé del ladrón,"
+ },
+ {
+  "id": "M1#3075",
+  "es": "pero ¿ha oído este otro rumor?"
+ },
+ {
+  "id": "M1#3076",
+  "es": "Hay un almacén en el puerto"
+ },
+ {
+  "id": "M1#3077",
+  "es": "que ya no se usa, pero..."
+ },
+ {
+  "id": "M1#3078",
+  "es": "Dicen que allí aparece algo."
+ },
+ {
+  "id": "M1#3079",
+  "es": "Un fantasma."
+ },
+ {
+  "id": "M1#3080",
+  "es": "Un fantasma."
+ },
+ {
+  "id": "M1#3081",
+  "es": "Qué absurdo."
+ },
+ {
+  "id": "M1#3082",
+  "es": "Ja, ja. Me imaginaba que diría eso, señor."
+ },
+ {
+  "id": "M1#3083",
+  "es": "Gracias por ser siempre cliente habitual."
+ },
+ {
+  "id": "M1#3084",
+  "es": "¡Espero seguir viéndole por aquí!"
+ },
+ {
+  "id": "M1#3085",
+  "es": "¡Uy!"
+ },
+ {
+  "id": "M1#3086",
+  "es": "¡¿Q-quién anda ahí? A estas horas!"
+ },
+ {
+  "id": "M1#3087",
+  "es": "¡S-señor, no puede hacer esto! A estas horas,"
+ },
+ {
+  "id": "M1#3088",
+  "es": "volver hasta aquí"
+ },
+ {
+  "id": "M1#3089",
+  "es": "¡E-espere, usted es"
+ },
+ {
+  "id": "M1#3090",
+  "es": "ese ladrón del que habla todo el puerto?"
+ },
+ {
+  "id": "M1#3091",
+  "es": "Me temo que no."
+ },
+ {
+  "id": "M1#3092",
+  "es": "Estoy más cerca del otro rumor,"
+ },
+ {
+  "id": "M1#3093",
+  "es": "El otro..."
+ },
+ {
+  "id": "M1#3094",
+  "es": " ¿¡F-fantasma?!"
+ },
+ {
+  "id": "M1#3095",
+  "es": "¡Aaaaah!"
+ },
+ {
+  "id": "M1#3096",
+  "es": "Para un humano, vampiros y fantasmas son"
+ },
+ {
+  "id": "M1#3097",
+  "es": "más o menos lo mismo, supongo."
+ },
+ {
+  "id": "M1#3098",
+  "es": "Ambos vagan sin poder morir."
+ },
+ {
+  "id": "M1#3099",
+  "es": "Aguante un poco más, ¿quiere?"
+ },
+ {
+  "id": "M1#3100",
+  "es": "Solo espere un poco más."
+ },
+ {
+  "id": "M1#3101",
+  "es": "¿Oh? No le había visto antes, señor."
+ },
+ {
+  "id": "M1#3102",
+  "es": "Tenemos de las bebidas más fuertes, así que"
+ },
+ {
+  "id": "M1#3103",
+  "es": "no se vaya a desplomar."
+ },
+ {
+  "id": "M1#3104",
+  "es": "¿Piensa alistarse en el ejército, señor?"
+ },
+ {
+  "id": "M1#3105",
+  "es": "El ejército... Nunca lo he considerado."
+ },
+ {
+  "id": "M1#3106",
+  "es": "Ya me lo imaginaba. Oiga, ¿de qué familia"
+ },
+ {
+  "id": "M1#3107",
+  "es": "distinguida es usted el joven señorito?"
+ },
+ {
+  "id": "M1#3108",
+  "es": "Un fantasma..."
+ },
+ {
+  "id": "M1#3109",
+  "es": "¿Oh? Me gustaría conocerlo algún día,"
+ },
+ {
+  "id": "M1#3110",
+  "es": "a ese supuesto fantasma."
+ },
+ {
+  "id": "M1#3111",
+  "es": "¡N-no diga tonterías!"
+ },
+ {
+  "id": "M1#3112",
+  "es": "No quiero saber nada de algo tan"
+ },
+ {
+  "id": "M1#3113",
+  "es": "raro, yo no."
+ },
+ {
+  "id": "M1#3114",
+  "es": "Un cliente tan raro como usted, joven,"
+ },
+ {
+  "id": "M1#3115",
+  "es": "es alguien a quien tengo que cuidar."
+ },
+ {
+  "id": "M1#3116",
+  "es": "¿En qué puedo ayudarle?"
+ },
+ {
+  "id": "M1#3117",
+  "es": "¿Le pasa algo?"
+ },
+ {
+  "id": "M1#3118",
+  "es": "Soy Schneider, el médico."
+ },
+ {
+  "id": "M1#3119",
+  "es": "Mi horario de consulta empieza enseguida."
+ }
+]

@@ -1,0 +1,802 @@
+[
+ {
+  "id": "M2/name0",
+  "es": "Jeremy"
+ },
+ {
+  "id": "M2/job0",
+  "es": "artista callejero"
+ },
+ {
+  "id": "M2/name1",
+  "es": "Wally"
+ },
+ {
+  "id": "M2/job1",
+  "es": "vagabundo"
+ },
+ {
+  "id": "M2/name2",
+  "es": "Oliver"
+ },
+ {
+  "id": "M2/job2",
+  "es": "cliente del pub"
+ },
+ {
+  "id": "M2/name3",
+  "es": "Matthew"
+ },
+ {
+  "id": "M2/job3",
+  "es": "maestro"
+ },
+ {
+  "id": "M2/name4",
+  "es": "Stanley"
+ },
+ {
+  "id": "M2/job4",
+  "es": "director del museo"
+ },
+ {
+  "id": "M2/name5",
+  "es": "Wayne"
+ },
+ {
+  "id": "M2/job5",
+  "es": "niño"
+ },
+ {
+  "id": "M2/name6",
+  "es": "Gilbert"
+ },
+ {
+  "id": "M2/job6",
+  "es": "alcalde de Londres"
+ },
+ {
+  "id": "M2/name7",
+  "es": "Colin"
+ },
+ {
+  "id": "M2/job7",
+  "es": "policía"
+ },
+ {
+  "id": "M2/name8",
+  "es": "Patrick"
+ },
+ {
+  "id": "M2/job8",
+  "es": "preso"
+ },
+ {
+  "id": "M2/name9",
+  "es": "Darrell"
+ },
+ {
+  "id": "M2/job9",
+  "es": "sastre"
+ },
+ {
+  "id": "M2/name10",
+  "es": "Tom"
+ },
+ {
+  "id": "M2/job10",
+  "es": "cochero"
+ },
+ {
+  "id": "M2/name11",
+  "es": "Graham"
+ },
+ {
+  "id": "M2/job11",
+  "es": "tasador de arte"
+ },
+ {
+  "id": "M2/name12",
+  "es": "Lance"
+ },
+ {
+  "id": "M2/job12",
+  "es": "comandante"
+ },
+ {
+  "id": "M2/name13",
+  "es": "Luke"
+ },
+ {
+  "id": "M2/job13",
+  "es": "agente de empleo"
+ },
+ {
+  "id": "M2/name14",
+  "es": "Bradford"
+ },
+ {
+  "id": "M2/job14",
+  "es": "casamentero"
+ },
+ {
+  "id": "M2/name15",
+  "es": "Peter"
+ },
+ {
+  "id": "M2/job15",
+  "es": "carpintero"
+ },
+ {
+  "id": "M2/name16",
+  "es": "Dean"
+ },
+ {
+  "id": "M2/job16",
+  "es": "relojero"
+ },
+ {
+  "id": "M2/name17",
+  "es": "Claude"
+ },
+ {
+  "id": "M2/job17",
+  "es": "neurólogo"
+ },
+ {
+  "id": "M2/name18",
+  "es": "Lenny"
+ },
+ {
+  "id": "M2/job18",
+  "es": "curtidor"
+ },
+ {
+  "id": "M2/name19",
+  "es": "Gerald"
+ },
+ {
+  "id": "M2/job19",
+  "es": "diseñador de loza"
+ },
+ {
+  "id": "M2/name20",
+  "es": "Tony"
+ },
+ {
+  "id": "M2/job20",
+  "es": "ferretero"
+ },
+ {
+  "id": "M2/name21",
+  "es": "Kurt"
+ },
+ {
+  "id": "M2/job21",
+  "es": "estanquero"
+ },
+ {
+  "id": "M2/name22",
+  "es": "Clement"
+ },
+ {
+  "id": "M2/job22",
+  "es": "sombrerero"
+ },
+ {
+  "id": "M2/name23",
+  "es": "Percy"
+ },
+ {
+  "id": "M2/job23",
+  "es": "sastre"
+ },
+ {
+  "id": "M2/name24",
+  "es": "Mark"
+ },
+ {
+  "id": "M2/job24",
+  "es": "zapatero"
+ },
+ {
+  "id": "M2/name25",
+  "es": "Craig"
+ },
+ {
+  "id": "M2/job25",
+  "es": "dueño relojería"
+ },
+ {
+  "id": "M2/name26",
+  "es": "Warren"
+ },
+ {
+  "id": "M2/job26",
+  "es": "óptico"
+ },
+ {
+  "id": "M2/name27",
+  "es": "Robin"
+ },
+ {
+  "id": "M2/job27",
+  "es": "barbero"
+ },
+ {
+  "id": "M2/name28",
+  "es": "Cecil"
+ },
+ {
+  "id": "M2/job28",
+  "es": "vendedor de jabón"
+ },
+ {
+  "id": "M2/name29",
+  "es": "Brian"
+ },
+ {
+  "id": "M2/job29",
+  "es": "vendedor de té"
+ },
+ {
+  "id": "M2/name30",
+  "es": "Lewis"
+ },
+ {
+  "id": "M2/job30",
+  "es": "escritor"
+ },
+ {
+  "id": "M2/name31",
+  "es": "Robert"
+ },
+ {
+  "id": "M2/job31",
+  "es": "librero"
+ },
+ {
+  "id": "M2/name32",
+  "es": "Scott"
+ },
+ {
+  "id": "M2/job32",
+  "es": "vendedor de licor"
+ },
+ {
+  "id": "M2/name33",
+  "es": "Ernest"
+ },
+ {
+  "id": "M2/job33",
+  "es": "camarero"
+ },
+ {
+  "id": "M2/name34",
+  "es": "Dudley"
+ },
+ {
+  "id": "M2/job34",
+  "es": "posadero"
+ },
+ {
+  "id": "M2/name35",
+  "es": "Epstein"
+ },
+ {
+  "id": "M2/job35",
+  "es": "conde"
+ },
+ {
+  "id": "M2/name36",
+  "es": "Philip"
+ },
+ {
+  "id": "M2/job36",
+  "es": "crupier"
+ },
+ {
+  "id": "M2/name37",
+  "es": "Frank"
+ },
+ {
+  "id": "M2/job37",
+  "es": "paisajista"
+ },
+ {
+  "id": "M2/name38",
+  "es": "Sean"
+ },
+ {
+  "id": "M2/job38",
+  "es": "artista vanguardia"
+ },
+ {
+  "id": "M2/name39",
+  "es": "Justin"
+ },
+ {
+  "id": "M2/job39",
+  "es": "empleado de banca"
+ },
+ {
+  "id": "M2/name40",
+  "es": "Ralph"
+ },
+ {
+  "id": "M2/job40",
+  "es": "bibliotecario"
+ },
+ {
+  "id": "M2/name41",
+  "es": "Abraham"
+ },
+ {
+  "id": "M2/job41",
+  "es": "alquila barcas"
+ },
+ {
+  "id": "M2/name42",
+  "es": "Quentin"
+ },
+ {
+  "id": "M2/job42",
+  "es": "médico"
+ },
+ {
+  "id": "M2/name43",
+  "es": "Wilfred"
+ },
+ {
+  "id": "M2/job43",
+  "es": "prestamista"
+ },
+ {
+  "id": "M2/name44",
+  "es": "Francis"
+ },
+ {
+  "id": "M2/job44",
+  "es": "anticuario"
+ },
+ {
+  "id": "M2/name45",
+  "es": "Anthony"
+ },
+ {
+  "id": "M2/job45",
+  "es": "joyero"
+ },
+ {
+  "id": "M2/name46",
+  "es": "Nick"
+ },
+ {
+  "id": "M2/job46",
+  "es": "obrero"
+ },
+ {
+  "id": "M2/name47",
+  "es": "Arthur"
+ },
+ {
+  "id": "M2/job47",
+  "es": "peluquero"
+ },
+ {
+  "id": "M2/name48",
+  "es": "Daniel"
+ },
+ {
+  "id": "M2/job48",
+  "es": "obrero de cola"
+ },
+ {
+  "id": "M2/name49",
+  "es": "Malcolm"
+ },
+ {
+  "id": "M2/job49",
+  "es": "obrero cárnico"
+ },
+ {
+  "id": "M2/name50",
+  "es": "Ted"
+ },
+ {
+  "id": "M2/job50",
+  "es": "obrero de cerillas"
+ },
+ {
+  "id": "M2/name51",
+  "es": "Max"
+ },
+ {
+  "id": "M2/job51",
+  "es": "???"
+ },
+ {
+  "id": "M2/name52",
+  "es": "Tim"
+ },
+ {
+  "id": "M2/job52",
+  "es": "niño"
+ },
+ {
+  "id": "M2/name53",
+  "es": "Finn"
+ },
+ {
+  "id": "M2/job53",
+  "es": "detective"
+ },
+ {
+  "id": "M2/name54",
+  "es": "Bruce"
+ },
+ {
+  "id": "M2/job54",
+  "es": "director benéfico"
+ },
+ {
+  "id": "M2/name55",
+  "es": "Norman"
+ },
+ {
+  "id": "M2/job55",
+  "es": "concejal"
+ },
+ {
+  "id": "M2/name56",
+  "es": "Isaac"
+ },
+ {
+  "id": "M2/job56",
+  "es": "filósofo"
+ },
+ {
+  "id": "M2/name57",
+  "es": "Felix"
+ },
+ {
+  "id": "M2/job57",
+  "es": "científico"
+ },
+ {
+  "id": "M2/name58",
+  "es": "Rex"
+ },
+ {
+  "id": "M2/job58",
+  "es": "actor"
+ },
+ {
+  "id": "M2/name59",
+  "es": "Marvin"
+ },
+ {
+  "id": "M2/job59",
+  "es": "barón"
+ },
+ {
+  "id": "M2/name60",
+  "es": "Maurice"
+ },
+ {
+  "id": "M2/job60",
+  "es": "jefe ferrocarril"
+ },
+ {
+  "id": "M2/name61",
+  "es": "Gregory"
+ },
+ {
+  "id": "M2/job61",
+  "es": "periodista"
+ },
+ {
+  "id": "M2/name62",
+  "es": "Angela"
+ },
+ {
+  "id": "M2/job62",
+  "es": "tendera"
+ },
+ {
+  "id": "M2/name63",
+  "es": "Agnes"
+ },
+ {
+  "id": "M2/job63",
+  "es": "asistenta"
+ },
+ {
+  "id": "M2/name64",
+  "es": "Claudia"
+ },
+ {
+  "id": "M2/job64",
+  "es": "lavandera"
+ },
+ {
+  "id": "M2/name65",
+  "es": "Maud"
+ },
+ {
+  "id": "M2/job65",
+  "es": "nodriza"
+ },
+ {
+  "id": "M2/name66",
+  "es": "Sonia"
+ },
+ {
+  "id": "M2/job66",
+  "es": "mujer de la calle"
+ },
+ {
+  "id": "M2/name67",
+  "es": "Winifred"
+ },
+ {
+  "id": "M2/job67",
+  "es": "telefonista"
+ },
+ {
+  "id": "M2/name68",
+  "es": "Sylvia"
+ },
+ {
+  "id": "M2/job68",
+  "es": "oficinista"
+ },
+ {
+  "id": "M2/name69",
+  "es": "Patty"
+ },
+ {
+  "id": "M2/job69",
+  "es": "dueña de tazas"
+ },
+ {
+  "id": "M2/name70",
+  "es": "Vivian"
+ },
+ {
+  "id": "M2/job70",
+  "es": "dama de sociedad"
+ },
+ {
+  "id": "M2/name71",
+  "es": "Bridget"
+ },
+ {
+  "id": "M2/job71",
+  "es": "esposa filántropo"
+ },
+ {
+  "id": "M2/name72",
+  "es": "Charlotte"
+ },
+ {
+  "id": "M2/job72",
+  "es": "esposa burguesa"
+ },
+ {
+  "id": "M2/name73",
+  "es": "Mary"
+ },
+ {
+  "id": "M2/job73",
+  "es": "estudiante"
+ },
+ {
+  "id": "M2/name74",
+  "es": "Mike"
+ },
+ {
+  "id": "M2/job74",
+  "es": "colegial"
+ },
+ {
+  "id": "M2/name75",
+  "es": "Roberta"
+ },
+ {
+  "id": "M2/job75",
+  "es": "diseñadora textil"
+ },
+ {
+  "id": "M2/name76",
+  "es": "Stella"
+ },
+ {
+  "id": "M2/job76",
+  "es": "monja"
+ },
+ {
+  "id": "M2/name77",
+  "es": "Belinda"
+ },
+ {
+  "id": "M2/job77",
+  "es": "pintora"
+ },
+ {
+  "id": "M2/name78",
+  "es": "Samantha"
+ },
+ {
+  "id": "M2/job78",
+  "es": "enfermera"
+ },
+ {
+  "id": "M2/name79",
+  "es": "Virginia"
+ },
+ {
+  "id": "M2/job79",
+  "es": "señora"
+ },
+ {
+  "id": "M2/name80",
+  "es": "Jill"
+ },
+ {
+  "id": "M2/job80",
+  "es": "niña"
+ },
+ {
+  "id": "M2/name81",
+  "es": "Henrietta"
+ },
+ {
+  "id": "M2/job81",
+  "es": "baronesa"
+ },
+ {
+  "id": "M2/name82",
+  "es": "Rose"
+ },
+ {
+  "id": "M2/job82",
+  "es": "hija del conde"
+ },
+ {
+  "id": "M2/name83",
+  "es": "Clotilde"
+ },
+ {
+  "id": "M2/job83",
+  "es": "viajera francesa"
+ },
+ {
+  "id": "M2/name84",
+  "es": "Nicole"
+ },
+ {
+  "id": "M2/job84",
+  "es": "camarera"
+ },
+ {
+  "id": "M2/name85",
+  "es": "Janis"
+ },
+ {
+  "id": "M2/job85",
+  "es": "clienta del pub"
+ },
+ {
+  "id": "M2/name86",
+  "es": "Agatha"
+ },
+ {
+  "id": "M2/job86",
+  "es": "cocinera"
+ },
+ {
+  "id": "M2/name87",
+  "es": "Martha"
+ },
+ {
+  "id": "M2/job87",
+  "es": "obrera"
+ },
+ {
+  "id": "M2/name88",
+  "es": "Rhoda"
+ },
+ {
+  "id": "M2/job88",
+  "es": "obrera"
+ },
+ {
+  "id": "M2/name89",
+  "es": "Becky"
+ },
+ {
+  "id": "M2/job89",
+  "es": "vendedora jabón"
+ },
+ {
+  "id": "M2/name90",
+  "es": "Lorna"
+ },
+ {
+  "id": "M2/job90",
+  "es": "anciana"
+ },
+ {
+  "id": "M2/name91",
+  "es": "Pauline"
+ },
+ {
+  "id": "M2/job91",
+  "es": "niña"
+ },
+ {
+  "id": "M2/name92",
+  "es": "Nellie"
+ },
+ {
+  "id": "M2/job92",
+  "es": "camarera de bar"
+ },
+ {
+  "id": "M2/name93",
+  "es": "Sarah"
+ },
+ {
+  "id": "M2/job93",
+  "es": "zapatera"
+ },
+ {
+  "id": "M2/name94",
+  "es": "Anna"
+ },
+ {
+  "id": "M2/job94",
+  "es": "turista"
+ },
+ {
+  "id": "M2/name95",
+  "es": "Vanessa"
+ },
+ {
+  "id": "M2/job95",
+  "es": "posadera"
+ },
+ {
+  "id": "M2/name96",
+  "es": "Beth"
+ },
+ {
+  "id": "M2/job96",
+  "es": "chica de campo"
+ },
+ {
+  "id": "M2/name97",
+  "es": "Madeline"
+ },
+ {
+  "id": "M2/job97",
+  "es": "vieja casera"
+ },
+ {
+  "id": "M2/name98",
+  "es": "Clio"
+ },
+ {
+  "id": "M2/job98",
+  "es": "sombrerera"
+ },
+ {
+  "id": "M2/name99",
+  "es": "Anita"
+ },
+ {
+  "id": "M2/job99",
+  "es": "esposa licorero"
+ }
+]

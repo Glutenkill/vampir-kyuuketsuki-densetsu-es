@@ -1,0 +1,322 @@
+[
+ {
+  "id": "SLPS_019.32@1F98",
+  "es": "Tipo"
+ },
+ {
+  "id": "SLPS_019.32@1F90",
+  "es": "Vit"
+ },
+ {
+  "id": "SLPS_019.32@1F88",
+  "es": "Fue"
+ },
+ {
+  "id": "SLPS_019.32@1F80",
+  "es": "Crít"
+ },
+ {
+  "id": "SLPS_019.32@1FAC",
+  "es": "Combate"
+ },
+ {
+  "id": "SLPS_019.32@1FA4",
+  "es": "Trabajo"
+ },
+ {
+  "id": "SLPS_019.32@1FA0",
+  "es": " "
+ },
+ {
+  "id": "SLPS_019.32@0",
+  "es": "0"
+ },
+ {
+  "id": "SLPS_019.32@3",
+  "es": "1"
+ },
+ {
+  "id": "SLPS_019.32@9",
+  "es": "3"
+ },
+ {
+  "id": "SLPS_019.32@C",
+  "es": "4"
+ },
+ {
+  "id": "SLPS_019.32@18",
+  "es": "8"
+ },
+ {
+  "id": "SLPS_019.32@20",
+  "es": "normal"
+ },
+ {
+  "id": "SLPS_019.32@38",
+  "es": "nada"
+ },
+ {
+  "id": "SLPS_019.32@134",
+  "es": "STAGE"
+ },
+ {
+  "id": "SLPS_019.32@140",
+  "es": "VAMPIRE"
+ },
+ {
+  "id": "SLPS_019.32@150",
+  "es": "Ajuste ND"
+ },
+ {
+  "id": "SLPS_019.32@160",
+  "es": "límite crítico"
+ },
+ {
+  "id": "SLPS_019.32@21C",
+  "es": "Duran"
+ },
+ {
+  "id": "SLPS_019.32@228",
+  "es": "Christopher"
+ },
+ {
+  "id": "SLPS_019.32@5F0",
+  "es": "Esperando..."
+ },
+ {
+  "id": "SLPS_019.32@5FC",
+  "es": "¡No hay Flujo de sangre para beber!"
+ },
+ {
+  "id": "SLPS_019.32@644",
+  "es": "Invocar/Mandar"
+ },
+ {
+  "id": "SLPS_019.32@650",
+  "es": "¡No puedes invocar!"
+ },
+ {
+  "id": "SLPS_019.32@664",
+  "es": "Mensaje"
+ },
+ {
+  "id": "SLPS_019.32@66C",
+  "es": "No hay sirvientes directos que mandar."
+ },
+ {
+  "id": "SLPS_019.32@688",
+  "es": "¡No puedes invocar más!"
+ },
+ {
+  "id": "SLPS_019.32@6A0",
+  "es": "No hay sirvientes directos."
+ },
+ {
+  "id": "SLPS_019.32@844",
+  "es": "Transformar"
+ },
+ {
+  "id": "SLPS_019.32@84C",
+  "es": "¡No queda poder de transformación!"
+ },
+ {
+  "id": "SLPS_019.32@864",
+  "es": "Reparando ataúd..."
+ },
+ {
+  "id": "SLPS_019.32@878",
+  "es": "Esperando"
+ },
+ {
+  "id": "SLPS_019.32@880",
+  "es": "Amanece"
+ },
+ {
+  "id": "SLPS_019.32@88C",
+  "es": "Anochece"
+ },
+ {
+  "id": "SLPS_019.32@898",
+  "es": "¡Herida mortal!"
+ },
+ {
+  "id": "SLPS_019.32@8CC",
+  "es": "PAUSA"
+ },
+ {
+  "id": "SLPS_019.32@8D8",
+  "es": "Salir del juego"
+ },
+ {
+  "id": "SLPS_019.32@8E4",
+  "es": "¿Seguro?"
+ },
+ {
+  "id": "SLPS_019.32@8FC",
+  "es": "FIN DEL JUEGO"
+ },
+ {
+  "id": "SLPS_019.32@910",
+  "es": "¡Se acabó el poder de transformación!"
+ },
+ {
+  "id": "SLPS_019.32@A50",
+  "es": "Antes del recuento"
+ },
+ {
+  "id": "SLPS_019.32@AA0",
+  "es": "Tras el recuento"
+ },
+ {
+  "id": "SLPS_019.32@C0C",
+  "es": "¡El profesor destruyó tu ataúd!"
+ },
+ {
+  "id": "SLPS_019.32@C28",
+  "es": "Directo"
+ },
+ {
+  "id": "SLPS_019.32@C30",
+  "es": " ha sido purificado!"
+ },
+ {
+  "id": "SLPS_019.32@C40",
+  "es": "Subord."
+ },
+ {
+  "id": "SLPS_019.32@C48",
+  "es": ": ¡mensaje fallido!"
+ },
+ {
+  "id": "SLPS_019.32@C60",
+  "es": " ha empezado a luchar!"
+ },
+ {
+  "id": "SLPS_019.32@C70",
+  "es": ": ¡mensaje entregado!"
+ },
+ {
+  "id": "SLPS_019.32@C88",
+  "es": " "
+ },
+ {
+  "id": "SLPS_019.32@C8C",
+  "es": " ahora es subordinado."
+ },
+ {
+  "id": "SLPS_019.32@C9C",
+  "es": " está herido de muerte!"
+ },
+ {
+  "id": "SLPS_019.32@CB0",
+  "es": " está acorralado."
+ },
+ {
+  "id": "SLPS_019.32@CC0",
+  "es": " ¡derrotado!"
+ },
+ {
+  "id": "SLPS_019.32@CCC",
+  "es": " ha sido derrotado!"
+ },
+ {
+  "id": "SLPS_019.32@D9C",
+  "es": "Van Helsing"
+ },
+ {
+  "id": "SLPS_019.32@DA8",
+  "es": "Morris"
+ },
+ {
+  "id": "SLPS_019.32@DB0",
+  "es": "Harker"
+ },
+ {
+  "id": "SLPS_019.32@DBC",
+  "es": "Holmwood"
+ },
+ {
+  "id": "SLPS_019.32@DCC",
+  "es": "Seward"
+ },
+ {
+  "id": "SLPS_019.32@DF0",
+  "es": "M"
+ },
+ {
+  "id": "SLPS_019.32@DF4",
+  "es": "F"
+ },
+ {
+  "id": "SLPS_019.32@DF8",
+  "es": "Directo"
+ },
+ {
+  "id": "SLPS_019.32@E00",
+  "es": "Subord"
+ },
+ {
+  "id": "SLPS_019.32@E08",
+  "es": "Dhampir"
+ },
+ {
+  "id": "SLPS_019.32@E14",
+  "es": "Nosferatu"
+ },
+ {
+  "id": "SLPS_019.32@E24",
+  "es": "a"
+ },
+ {
+  "id": "SLPS_019.32@EF4",
+  "es": "Vampiro"
+ },
+ {
+  "id": "SLPS_019.32@F04",
+  "es": "Tipo trabajo"
+ },
+ {
+  "id": "SLPS_019.32@F10",
+  "es": "Tipo combate"
+ },
+ {
+  "id": "SLPS_019.32@F6C",
+  "es": "¿Hablar con quién?"
+ },
+ {
+  "id": "SLPS_019.32@F80",
+  "es": "¿Beber de quién?"
+ },
+ {
+  "id": "SLPS_019.32@1398",
+  "es": "Aldeano 2"
+ },
+ {
+  "id": "SLPS_019.32@13A0",
+  "es": "Aldeano 1"
+ },
+ {
+  "id": "SLPS_019.32@13A8",
+  "es": "Soldado"
+ },
+ {
+  "id": "SLPS_019.32@13B0",
+  "es": "Rowena"
+ },
+ {
+  "id": "SLPS_019.32@13BC",
+  "es": "Ragash"
+ },
+ {
+  "id": "SLPS_019.32@13C8",
+  "es": "Rusalie"
+ },
+ {
+  "id": "SLPS_019.32@13D4",
+  "es": "Sistina"
+ },
+ {
+  "id": "SLPS_019.32@13E4",
+  "es": "Orgo"
+ }
+]

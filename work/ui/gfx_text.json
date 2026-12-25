@@ -1,0 +1,205 @@
+[
+ {
+  "file": "DC/DOP.DAT",
+  "off": "0x40",
+  "kind": "strip",
+  "text": "Como alas que surcan el vacío,",
+  "jp_index": 0
+ },
+ {
+  "file": "DC/DOP.DAT",
+  "off": "0x1200",
+  "kind": "strip",
+  "text": "el pasado vuelve a huir, más allá del recuerdo...",
+  "jp_index": 1
+ },
+ {
+  "file": "DC/DOP.DAT",
+  "off": "0x23c0",
+  "kind": "strip",
+  "text": "Nadie puede detener el tiempo.",
+  "jp_index": 2
+ },
+ {
+  "file": "DC/DOP.DAT",
+  "off": "0x3580",
+  "kind": "strip",
+  "text": "Pasa sin piedad,",
+  "jp_index": 3
+ },
+ {
+  "file": "DC/DOP.DAT",
+  "off": "0x4740",
+  "kind": "strip",
+  "text": "y un Vampir solo puede vagar por la eternidad.",
+  "jp_index": 4
+ },
+ {
+  "file": "DC/DOP.DAT",
+  "off": "0x5900",
+  "kind": "strip",
+  "text": "Miles de días, decenas de miles de noches...",
+  "jp_index": 5
+ },
+ {
+  "file": "DC/DOP.DAT",
+  "off": "0x6ac0",
+  "kind": "strip",
+  "text": "En la negra oscuridad, una voz llama: «Despierta».",
+  "jp_index": 6
+ },
+ {
+  "file": "DC/DOP.DAT",
+  "off": "0x7c80",
+  "kind": "strip",
+  "text": "Mi nombre es...",
+  "jp_index": 7
+ },
+ {
+  "file": "DC/DD3.DAT",
+  "off": "0x28",
+  "kind": "strip",
+  "text": "En la pena, la rosa se marchita."
+ },
+ {
+  "file": "DC/DD3.DAT",
+  "off": "0x11e8",
+  "kind": "strip",
+  "text": "Buscando el fin del tiempo, vago."
+ },
+ {
+  "file": "DC/DD3.DAT",
+  "off": "0x23a8",
+  "kind": "strip",
+  "text": "Soledad insoportable, vacío..."
+ },
+ {
+  "file": "DC/DD3.DAT",
+  "off": "0x3568",
+  "kind": "strip",
+  "text": "Busque en todo el mundo, mi amor se fue."
+ },
+ {
+  "file": "DC/DD3.DAT",
+  "off": "0x4728",
+  "kind": "strip",
+  "text": "Busque en todo el mundo, nada supera este amor."
+ },
+ {
+  "file": "DC/DED.DAT",
+  "off": "0x28",
+  "kind": "strip",
+  "text": "En la pena, la rosa se marchita."
+ },
+ {
+  "file": "DC/DED.DAT",
+  "off": "0x11e8",
+  "kind": "strip",
+  "text": "Buscando el fin del tiempo, vago."
+ },
+ {
+  "file": "DC/DED.DAT",
+  "off": "0x23a8",
+  "kind": "strip",
+  "text": "Soledad insoportable, vacío..."
+ },
+ {
+  "file": "DC/DED.DAT",
+  "off": "0x3568",
+  "kind": "strip",
+  "text": "Busque en todo el mundo, mi amor se fue."
+ },
+ {
+  "file": "DC/DED.DAT",
+  "off": "0x4728",
+  "kind": "strip",
+  "text": "Busque en todo el mundo, nada supera este amor."
+ },
+ {
+  "file": "DC/LDN.DAT",
+  "off": "0x25c5c",
+  "kind": "strip",
+  "text": "En la pena, la rosa se marchita."
+ },
+ {
+  "file": "DC/LDN.DAT",
+  "off": "0x26e1c",
+  "kind": "strip",
+  "text": "Buscando el fin del tiempo, vago."
+ },
+ {
+  "file": "DC/LDN.DAT",
+  "off": "0x27fdc",
+  "kind": "strip",
+  "text": "Soledad insoportable, vacío..."
+ },
+ {
+  "file": "DC/LDN.DAT",
+  "off": "0x2919c",
+  "kind": "strip",
+  "text": "Busque en todo el mundo, mi amor se fue."
+ },
+ {
+  "file": "DC/OPN.DAT",
+  "off": "0x41438",
+  "kind": "logo",
+  "text": "Vampir",
+  "size": 74,
+  "dy": -4
+ },
+ {
+  "file": "DC/OPN.DAT",
+  "off": "0x46ad8",
+  "kind": "subtitle",
+  "text": "La leyenda del vampiro",
+  "box": [
+   40,
+   70,
+   168,
+   20
+  ],
+  "size": 15,
+  "extra": [
+   {
+    "text": "Traducción al español: Glutenkill",
+    "box": [
+     40,
+     90,
+     168,
+     12
+    ],
+    "size": 9
+   }
+  ]
+ },
+ {
+  "file": "DC/ST.DAT",
+  "off": "0x20",
+  "kind": "lines",
+  "size": 11,
+  "jp": "staff roles",
+  "lines": [
+   "Productor",
+   "Director",
+   "Ayudante de dirección",
+   "Programador principal",
+   "Diseñador gráfico principal",
+   "Diseñador de sonido principal",
+   "Equipo",
+   "Guion",
+   "Planificador PocketStation",
+   "Ingeniero PocketStation",
+   "Programadores",
+   "Diseñadores gráficos",
+   "Vídeo",
+   "Productor asociado",
+   "Producción",
+   "Publicidad",
+   "Promoción",
+   "Coordinación de pruebas",
+   "Equipo de apoyo",
+   "©1999 ARTDINK. Traducción: Glutenkill"
+  ],
+  "text": "(roles)"
+ }
+]

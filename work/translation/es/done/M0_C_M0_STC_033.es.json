@@ -1,0 +1,322 @@
+[
+ {
+  "id": "M0#2640",
+  "es": "Usa tu poder para ser «murciélago» o «lobo»,"
+ },
+ {
+  "id": "M0#2641",
+  "es": "y luego niebla, transformándote en «Niebla»"
+ },
+ {
+  "id": "M0#2642",
+  "es": "también."
+ },
+ {
+  "id": "M0#2643",
+  "es": "Pero cuando tu Flujo de Sangre es bajo,"
+ },
+ {
+  "id": "M0#2644",
+  "es": "no puedes transformarte."
+ },
+ {
+  "id": "M0#2645",
+  "es": "Si necesitas moverte rápido o evitar peligros,"
+ },
+ {
+  "id": "M0#2646",
+  "es": "y cosas así, cada forma tiene sus propias"
+ },
+ {
+  "id": "M0#2647",
+  "es": "habilidades, así que úsalas con cabeza, ¿vale?"
+ },
+ {
+  "id": "M0#2648",
+  "es": "Lo importante que quería contarte"
+ },
+ {
+  "id": "M0#2649",
+  "es": "lo escribiré en una libreta."
+ },
+ {
+  "id": "M0#2650",
+  "es": "Léela si no entiendes algo."
+ },
+ {
+  "id": "M0#2651",
+  "es": "La ayuda que puedo darte "
+ },
+ {
+  "id": "M0#2652",
+  "es": ""
+ },
+ {
+  "id": "M0#2653",
+  "es": "es solo"
+ },
+ {
+  "id": "M0#2654",
+  "es": "esta."
+ },
+ {
+  "id": "M0#2655",
+  "es": "Ojalá pudiera serte más útil..."
+ },
+ {
+  "id": "M0#2656",
+  "es": "Mañana vuelvo al castillo de Eisen,"
+ },
+ {
+  "id": "M0#2657",
+  "es": "así que escribiré la libreta esta noche."
+ },
+ {
+  "id": "M0#2658",
+  "es": "La señorita Rusalie me ha dejado una libreta"
+ },
+ {
+  "id": "M0#2659",
+  "es": "bajo mi custodia."
+ },
+ {
+  "id": "M0#2660",
+  "es": "Me pidió que la miraras si"
+ },
+ {
+  "id": "M0#2661",
+  "es": "alguna vez te encuentras en apuros."
+ },
+ {
+  "id": "M0#2662",
+  "es": "      ... \"Libreta de Rusalie\" ..."
+ },
+ {
+  "id": "M0#2663",
+  "es": "<Leer>"
+ },
+ {
+  "id": "M0#2664",
+  "es": "<No leer>"
+ },
+ {
+  "id": "M0#2665",
+  "es": "Objetivo del juego: Vitalidad Crítica"
+ },
+ {
+  "id": "M0#2666",
+  "es": "Beber sangre: crear Nosferatu"
+ },
+ {
+  "id": "M0#2667",
+  "es": "Cazadores de vampiros"
+ },
+ {
+  "id": "M0#2668",
+  "es": "<Objetivo del juego>"
+ },
+ {
+  "id": "M0#2669",
+  "es": "Bebe sangre humana para acumular"
+ },
+ {
+  "id": "M0#2670",
+  "es": "la fuente especial de poder del Vampir, \"Vitalidad Crítica\","
+ },
+ {
+  "id": "M0#2671",
+  "es": "y derrota al vampiro."
+ },
+ {
+  "id": "M0#2672",
+  "es": "Acumula el valor establecido antes que el enemigo"
+ },
+ {
+  "id": "M0#2673",
+  "es": "para superar la fase."
+ },
+ {
+  "id": "M0#2674",
+  "es": "<Cómo aumentar la Vitalidad Crítica>"
+ },
+ {
+  "id": "M0#2675",
+  "es": "Bebe la sangre de un humano para crear un sirviente,"
+ },
+ {
+  "id": "M0#2676",
+  "es": "un \"Nosferatu\"."
+ },
+ {
+  "id": "M0#2677",
+  "es": "Cuando esto ocurre, tanto el Nosferatu como el"
+ },
+ {
+  "id": "M0#2678",
+  "es": "jugador ganan 1 punto de Vitalidad Crítica."
+ },
+ {
+  "id": "M0#2679",
+  "es": "· La Vitalidad Crítica puede repartirse libremente"
+ },
+ {
+  "id": "M0#2680",
+  "es": "  entre tus Nosferatu sirvientes."
+ },
+ {
+  "id": "M0#2681",
+  "es": "· Un Nosferatu sin Vitalidad Crítica"
+ },
+ {
+  "id": "M0#2682",
+  "es": "  no puede actuar de noche."
+ },
+ {
+  "id": "M0#2683",
+  "es": "<Nosferatu y Vitalidad Crítica>"
+ },
+ {
+  "id": "M0#2684",
+  "es": "Mujer - Tipo producción"
+ },
+ {
+  "id": "M0#2685",
+  "es": "  Duplica de noche su Vitalidad Crítica."
+ },
+ {
+  "id": "M0#2686",
+  "es": "Hombre - Tipo combate"
+ },
+ {
+  "id": "M0#2687",
+  "es": "  Quita Vitalidad Crítica a los Dhampir."
+ },
+ {
+  "id": "M0#2688",
+  "es": "· La Vitalidad Crítica que puede contener"
+ },
+ {
+  "id": "M0#2689",
+  "es": "  un solo Nosferatu es limitada."
+ },
+ {
+  "id": "M0#2690",
+  "es": "  Un Nosferatu que tiene mucha"
+ },
+ {
+  "id": "M0#2691",
+  "es": "  Vitalidad Crítica crecerá, y"
+ },
+ {
+  "id": "M0#2692",
+  "es": "  podrá contener aún más."
+ },
+ {
+  "id": "M0#2693",
+  "es": "<Beber sangre>"
+ },
+ {
+  "id": "M0#2694",
+  "es": "Visita una casa de noche para beber la sangre de sus habitantes."
+ },
+ {
+  "id": "M0#2695",
+  "es": "· Cuanto mejor te lleves con un vecino, más"
+ },
+ {
+  "id": "M0#2696",
+  "es": "  eficazmente se convertirá en Nosferatu."
+ },
+ {
+  "id": "M0#2697",
+  "es": "· Cuando un vecino se ha convertido del todo en Nosferatu,"
+ },
+ {
+  "id": "M0#2698",
+  "es": "  "
+ },
+ {
+  "id": "M0#2699",
+  "es": "  sus estadísticas suben."
+ },
+ {
+  "id": "M0#2700",
+  "es": "· Cuando el Flujo usado para beber sangre"
+ },
+ {
+  "id": "M0#2701",
+  "es": "  está bajo, ya no puedes beber sangre."
+ },
+ {
+  "id": "M0#2702",
+  "es": "  El Flujo de Sangre tiene un límite, así que"
+ },
+ {
+  "id": "M0#2703",
+  "es": "  beber sangre por noche está limitado."
+ },
+ {
+  "id": "M0#2704",
+  "es": "· Las estadísticas como Flujo y Salud"
+ },
+ {
+  "id": "M0#2705",
+  "es": "  se recuperan por la mañana."
+ },
+ {
+  "id": "M0#2706",
+  "es": "· Visita cada día el trabajo de un vecino"
+ },
+ {
+  "id": "M0#2707",
+  "es": "  durante el día para hacerte amigo suyo."
+ },
+ {
+  "id": "M0#2708",
+  "es": "· Si el enemigo bebe de la misma persona,"
+ },
+ {
+  "id": "M0#2709",
+  "es": "  puede ser difícil convertirla en Nosferatu."
+ },
+ {
+  "id": "M0#2710",
+  "es": "<Sobre los Nosferatu>"
+ },
+ {
+  "id": "M0#2711",
+  "es": "Los humanos bajo tu control al beber"
+ },
+ {
+  "id": "M0#2712",
+  "es": "su sangre se llaman \"Nosferatu\","
+ },
+ {
+  "id": "M0#2713",
+  "es": "y los humanos bajo el control de un vampiro enemigo"
+ },
+ {
+  "id": "M0#2714",
+  "es": "se llaman \"Dhampir\"."
+ },
+ {
+  "id": "M0#2715",
+  "es": "<Nosferatu directos y subordinados>"
+ },
+ {
+  "id": "M0#2716",
+  "es": "Los que creas bebiendo tú mismo son \"directos\","
+ },
+ {
+  "id": "M0#2717",
+  "es": "y los que crea un directo son \"subordinados\"."
+ },
+ {
+  "id": "M0#2718",
+  "es": "· Los Nosferatu directos reciben órdenes directamente de "
+ },
+ {
+  "id": "M0#2719",
+  "es": "."
+ }
+]

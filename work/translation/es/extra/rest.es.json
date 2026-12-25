@@ -1,0 +1,1042 @@
+[
+ {
+  "id": "MCX.BIN@228",
+  "es": "La partida principal no se puede guardar"
+ },
+ {
+  "id": "MCX.BIN@6EC",
+  "es": "Error al formatear."
+ },
+ {
+  "id": "MCX.BIN@70C",
+  "es": "Error al guardar."
+ },
+ {
+  "id": "MCX.BIN@724",
+  "es": "Error al cargar."
+ },
+ {
+  "id": "MCX.BIN@73C",
+  "es": "Estos datos de Vampir están dañados."
+ },
+ {
+  "id": "MCX.BIN@768",
+  "es": "Comprobando la Memory Card..."
+ },
+ {
+  "id": "MCX.BIN@790",
+  "es": "Guardando..."
+ },
+ {
+  "id": "MCX.BIN@7A0",
+  "es": "Cargando..."
+ },
+ {
+  "id": "MCX.BIN@7B0",
+  "es": "No hay datos de Vampir."
+ },
+ {
+  "id": "MCX.BIN@7D4",
+  "es": "No hay Memory Card insertada"
+ },
+ {
+  "id": "OPN.BIN@1C",
+  "es": "terribles ambiciones, cueste lo que cueste."
+ },
+ {
+  "id": "M0B.BIN@370",
+  "es": "Sangre usada"
+ },
+ {
+  "id": "M0B.BIN@368",
+  "es": "Fuerza"
+ },
+ {
+  "id": "M0B.BIN@360",
+  "es": "Intelecto"
+ },
+ {
+  "id": "M0B.BIN@358",
+  "es": "Encanto"
+ },
+ {
+  "id": "M0B.BIN@34C",
+  "es": "Progreso ND"
+ },
+ {
+  "id": "M0B.BIN@344",
+  "es": "Moralidad"
+ },
+ {
+  "id": "M0B.BIN@338",
+  "es": "Poder drenaje"
+ },
+ {
+  "id": "M0B.BIN@330",
+  "es": "Afinidad"
+ },
+ {
+  "id": "M0B.BIN@324",
+  "es": "Drenaje"
+ },
+ {
+  "id": "M1B.BIN@370",
+  "es": "Sangre usada"
+ },
+ {
+  "id": "M1B.BIN@368",
+  "es": "Fuerza"
+ },
+ {
+  "id": "M1B.BIN@360",
+  "es": "Intelecto"
+ },
+ {
+  "id": "M1B.BIN@358",
+  "es": "Encanto"
+ },
+ {
+  "id": "M1B.BIN@34C",
+  "es": "Progreso ND"
+ },
+ {
+  "id": "M1B.BIN@344",
+  "es": "Moralidad"
+ },
+ {
+  "id": "M1B.BIN@338",
+  "es": "Poder drenaje"
+ },
+ {
+  "id": "M1B.BIN@330",
+  "es": "Afinidad"
+ },
+ {
+  "id": "M1B.BIN@324",
+  "es": "Drenaje"
+ },
+ {
+  "id": "M2B.BIN@370",
+  "es": "Sangre usada"
+ },
+ {
+  "id": "M2B.BIN@368",
+  "es": "Fuerza"
+ },
+ {
+  "id": "M2B.BIN@360",
+  "es": "Intelecto"
+ },
+ {
+  "id": "M2B.BIN@358",
+  "es": "Encanto"
+ },
+ {
+  "id": "M2B.BIN@34C",
+  "es": "Progreso ND"
+ },
+ {
+  "id": "M2B.BIN@344",
+  "es": "Moralidad"
+ },
+ {
+  "id": "M2B.BIN@338",
+  "es": "Poder drenaje"
+ },
+ {
+  "id": "M2B.BIN@330",
+  "es": "Afinidad"
+ },
+ {
+  "id": "M2B.BIN@324",
+  "es": "Drenaje"
+ },
+ {
+  "id": "SLPS_019.32@711DD",
+  "es": "Calstatt"
+ },
+ {
+  "id": "SLPS_019.32@711EE",
+  "es": "Londres"
+ },
+ {
+  "id": "SLPS_019.32@71F88",
+  "es": "Casa"
+ },
+ {
+  "id": "SLPS_019.32@71FA4",
+  "es": "Choza del cazador"
+ },
+ {
+  "id": "SLPS_019.32@71FC0",
+  "es": "Horno"
+ },
+ {
+  "id": "SLPS_019.32@71FDC",
+  "es": "Casa"
+ },
+ {
+  "id": "SLPS_019.32@71FF8",
+  "es": "Zapatería"
+ },
+ {
+  "id": "SLPS_019.32@72014",
+  "es": "Casa"
+ },
+ {
+  "id": "SLPS_019.32@72030",
+  "es": "Choza carpintero"
+ },
+ {
+  "id": "SLPS_019.32@7204C",
+  "es": "Choza carretero"
+ },
+ {
+  "id": "SLPS_019.32@72068",
+  "es": "Iglesia"
+ },
+ {
+  "id": "SLPS_019.32@72084",
+  "es": "Herrería"
+ },
+ {
+  "id": "SLPS_019.32@720A0",
+  "es": "Choza apicultor"
+ },
+ {
+  "id": "SLPS_019.32@720BC",
+  "es": "Casa"
+ },
+ {
+  "id": "SLPS_019.32@720D8",
+  "es": "Establo vacas"
+ },
+ {
+  "id": "SLPS_019.32@720F4",
+  "es": "Casa"
+ },
+ {
+  "id": "SLPS_019.32@72110",
+  "es": "Cuadra"
+ },
+ {
+  "id": "SLPS_019.32@7212C",
+  "es": "Posada"
+ },
+ {
+  "id": "SLPS_019.32@72148",
+  "es": "Casa"
+ },
+ {
+  "id": "SLPS_019.32@72164",
+  "es": "Choza tejedor"
+ },
+ {
+  "id": "SLPS_019.32@72180",
+  "es": "Choza cervecero"
+ },
+ {
+  "id": "SLPS_019.32@7219C",
+  "es": "Mansión"
+ },
+ {
+  "id": "SLPS_019.32@721B8",
+  "es": "Casa"
+ },
+ {
+  "id": "SLPS_019.32@721D4",
+  "es": "Casa"
+ },
+ {
+  "id": "SLPS_019.32@721F0",
+  "es": "Castillo viejo"
+ },
+ {
+  "id": "SLPS_019.32@7220C",
+  "es": "Casa"
+ },
+ {
+  "id": "SLPS_019.32@72228",
+  "es": "Bosque de Narka"
+ },
+ {
+  "id": "SLPS_019.32@72244",
+  "es": "Bosque de Narka"
+ },
+ {
+  "id": "SLPS_019.32@72260",
+  "es": "Pasto"
+ },
+ {
+  "id": "SLPS_019.32@7227C",
+  "es": "Pozo"
+ },
+ {
+  "id": "SLPS_019.32@72298",
+  "es": "Lago Swanee"
+ },
+ {
+  "id": "SLPS_019.32@722B4",
+  "es": "Bosque de Narka"
+ },
+ {
+  "id": "SLPS_019.32@722D0",
+  "es": "Bosque de Narka"
+ },
+ {
+  "id": "SLPS_019.32@722EC",
+  "es": "Bosque de Narka"
+ },
+ {
+  "id": "SLPS_019.32@72308",
+  "es": "Lago Swanee"
+ },
+ {
+  "id": "SLPS_019.32@72324",
+  "es": "Trigal"
+ },
+ {
+  "id": "SLPS_019.32@72340",
+  "es": "Pozo"
+ },
+ {
+  "id": "SLPS_019.32@7235C",
+  "es": "Telar"
+ },
+ {
+  "id": "SLPS_019.32@72378",
+  "es": "Campo"
+ },
+ {
+  "id": "SLPS_019.32@72A5C",
+  "es": "Choza leñador"
+ },
+ {
+  "id": "SLPS_019.32@72A78",
+  "es": "Château"
+ },
+ {
+  "id": "SLPS_019.32@72A94",
+  "es": "Casa Stanberg"
+ },
+ {
+  "id": "SLPS_019.32@72AB0",
+  "es": "Stanberg Servants' Room"
+ },
+ {
+  "id": "SLPS_019.32@72ACC",
+  "es": "Almacén naval"
+ },
+ {
+  "id": "SLPS_019.32@72AE8",
+  "es": "Cuartel naval"
+ },
+ {
+  "id": "SLPS_019.32@72B04",
+  "es": "Taberna Kaiser"
+ },
+ {
+  "id": "SLPS_019.32@72B20",
+  "es": "Cuartel mercenario"
+ },
+ {
+  "id": "SLPS_019.32@72B3C",
+  "es": "Cuartel"
+ },
+ {
+  "id": "SLPS_019.32@72B58",
+  "es": "Casas en hilera"
+ },
+ {
+  "id": "SLPS_019.32@72B74",
+  "es": "Casas en hilera"
+ },
+ {
+  "id": "SLPS_019.32@72B90",
+  "es": "Casas en hilera"
+ },
+ {
+  "id": "SLPS_019.32@72BAC",
+  "es": "Almacén puerto"
+ },
+ {
+  "id": "SLPS_019.32@72BC8",
+  "es": "Almacén puerto"
+ },
+ {
+  "id": "SLPS_019.32@72BE4",
+  "es": "Almacén puerto"
+ },
+ {
+  "id": "SLPS_019.32@72C00",
+  "es": "Barco amarrado"
+ },
+ {
+  "id": "SLPS_019.32@72C1C",
+  "es": "Restaurante Neu"
+ },
+ {
+  "id": "SLPS_019.32@72C38",
+  "es": "Boutique Marlene"
+ },
+ {
+  "id": "SLPS_019.32@72C54",
+  "es": "Joyería"
+ },
+ {
+  "id": "SLPS_019.32@72C70",
+  "es": "Clínica Schneider"
+ },
+ {
+  "id": "SLPS_019.32@72C8C",
+  "es": "Mueblería"
+ },
+ {
+  "id": "SLPS_019.32@72CA8",
+  "es": "Casa vacía"
+ },
+ {
+  "id": "SLPS_019.32@72CC4",
+  "es": "Panadería Kuchen"
+ },
+ {
+  "id": "SLPS_019.32@72CE0",
+  "es": "Café Jahn"
+ },
+ {
+  "id": "SLPS_019.32@72CFC",
+  "es": "Cuchillería"
+ },
+ {
+  "id": "SLPS_019.32@72D18",
+  "es": "Perfumería"
+ },
+ {
+  "id": "SLPS_019.32@72D34",
+  "es": "Casa Kröger"
+ },
+ {
+  "id": "SLPS_019.32@72D50",
+  "es": "Casa Dellwald"
+ },
+ {
+  "id": "SLPS_019.32@72D6C",
+  "es": "Escuela"
+ },
+ {
+  "id": "SLPS_019.32@72D88",
+  "es": "Casa Wesseli"
+ },
+ {
+  "id": "SLPS_019.32@72DA4",
+  "es": "Casa Wolf"
+ },
+ {
+  "id": "SLPS_019.32@72DC0",
+  "es": "Almacén puerto"
+ },
+ {
+  "id": "SLPS_019.32@72DDC",
+  "es": "Casas en hilera"
+ },
+ {
+  "id": "SLPS_019.32@72DF8",
+  "es": "Vidriería"
+ },
+ {
+  "id": "SLPS_019.32@72E14",
+  "es": "Tintorería"
+ },
+ {
+  "id": "SLPS_019.32@72E30",
+  "es": "Casas"
+ },
+ {
+  "id": "SLPS_019.32@72E4C",
+  "es": "Casas"
+ },
+ {
+  "id": "SLPS_019.32@72E68",
+  "es": "Casas"
+ },
+ {
+  "id": "SLPS_019.32@72E84",
+  "es": "Barco amarrado"
+ },
+ {
+  "id": "SLPS_019.32@72EA0",
+  "es": "Teatro"
+ },
+ {
+  "id": "SLPS_019.32@72EBC",
+  "es": "Correos"
+ },
+ {
+  "id": "SLPS_019.32@72ED8",
+  "es": "Casas en hilera"
+ },
+ {
+  "id": "SLPS_019.32@72EF4",
+  "es": "Casas en hilera"
+ },
+ {
+  "id": "SLPS_019.32@72F10",
+  "es": "Casa comercial"
+ },
+ {
+  "id": "SLPS_019.32@72F2C",
+  "es": "Panadería Bekel"
+ },
+ {
+  "id": "SLPS_019.32@72F48",
+  "es": "Casas"
+ },
+ {
+  "id": "SLPS_019.32@72F64",
+  "es": "Ayuntamiento"
+ },
+ {
+  "id": "SLPS_019.32@72F80",
+  "es": "Casas en hilera"
+ },
+ {
+  "id": "SLPS_019.32@72F9C",
+  "es": "Casas en hilera"
+ },
+ {
+  "id": "SLPS_019.32@72FB8",
+  "es": "Granja Zille"
+ },
+ {
+  "id": "SLPS_019.32@72FD4",
+  "es": "Casas en hilera"
+ },
+ {
+  "id": "SLPS_019.32@72FF0",
+  "es": "Casas en hilera"
+ },
+ {
+  "id": "SLPS_019.32@7300C",
+  "es": "Casa vacía"
+ },
+ {
+  "id": "SLPS_019.32@73028",
+  "es": "Casas en hilera"
+ },
+ {
+  "id": "SLPS_019.32@73044",
+  "es": "Casas en hilera"
+ },
+ {
+  "id": "SLPS_019.32@73060",
+  "es": "Casas en hilera"
+ },
+ {
+  "id": "SLPS_019.32@7307C",
+  "es": "Sastrería"
+ },
+ {
+  "id": "SLPS_019.32@73098",
+  "es": "Funeraria"
+ },
+ {
+  "id": "SLPS_019.32@730B4",
+  "es": "Casas"
+ },
+ {
+  "id": "SLPS_019.32@730D0",
+  "es": "Casas"
+ },
+ {
+  "id": "SLPS_019.32@730EC",
+  "es": "Casas"
+ },
+ {
+  "id": "SLPS_019.32@73108",
+  "es": "Taberna Sanssouci"
+ },
+ {
+  "id": "SLPS_019.32@73124",
+  "es": "Casas"
+ },
+ {
+  "id": "SLPS_019.32@73140",
+  "es": "Casas"
+ },
+ {
+  "id": "SLPS_019.32@7315C",
+  "es": "Almacén viejo"
+ },
+ {
+  "id": "SLPS_019.32@73178",
+  "es": "Muelle viejo"
+ },
+ {
+  "id": "SLPS_019.32@73194",
+  "es": "Comedor Invos"
+ },
+ {
+  "id": "SLPS_019.32@731B0",
+  "es": "Posada León"
+ },
+ {
+  "id": "SLPS_019.32@731CC",
+  "es": "Aduana"
+ },
+ {
+  "id": "SLPS_019.32@731E8",
+  "es": "Posada Rosso"
+ },
+ {
+  "id": "SLPS_019.32@73204",
+  "es": "Tienda de ropa"
+ },
+ {
+  "id": "SLPS_019.32@73220",
+  "es": "Ultramarinos"
+ },
+ {
+  "id": "SLPS_019.32@7323C",
+  "es": "Floristería"
+ },
+ {
+  "id": "SLPS_019.32@73258",
+  "es": "Salón público"
+ },
+ {
+  "id": "SLPS_019.32@73274",
+  "es": "Guardacostas"
+ },
+ {
+  "id": "SLPS_019.32@73290",
+  "es": "Iglesia"
+ },
+ {
+  "id": "SLPS_019.32@732AC",
+  "es": "Monumento bosque"
+ },
+ {
+  "id": "SLPS_019.32@732C8",
+  "es": "Bosque"
+ },
+ {
+  "id": "SLPS_019.32@732E4",
+  "es": "Almacén puerto"
+ },
+ {
+  "id": "SLPS_019.32@73300",
+  "es": "Parque Alster"
+ },
+ {
+  "id": "SLPS_019.32@7331C",
+  "es": "Tierras de cultivo"
+ },
+ {
+  "id": "SLPS_019.32@73338",
+  "es": "Parque del puerto"
+ },
+ {
+  "id": "SLPS_019.32@73354",
+  "es": "Mercado"
+ },
+ {
+  "id": "SLPS_019.32@73370",
+  "es": "Mercado"
+ },
+ {
+  "id": "SLPS_019.32@7338C",
+  "es": "Mercado"
+ },
+ {
+  "id": "SLPS_019.32@733A8",
+  "es": "Cementerio"
+ },
+ {
+  "id": "SLPS_019.32@733C4",
+  "es": "Faro"
+ },
+ {
+  "id": "SLPS_019.32@7354C",
+  "es": "Mansión"
+ },
+ {
+  "id": "SLPS_019.32@73568",
+  "es": "Mansión"
+ },
+ {
+  "id": "SLPS_019.32@73584",
+  "es": "Mansión del conde"
+ },
+ {
+  "id": "SLPS_019.32@735A0",
+  "es": "Mansión político"
+ },
+ {
+  "id": "SLPS_019.32@735BC",
+  "es": "Tabaquería"
+ },
+ {
+  "id": "SLPS_019.32@735D8",
+  "es": "Joyería"
+ },
+ {
+  "id": "SLPS_019.32@735F4",
+  "es": "Sombrerería"
+ },
+ {
+  "id": "SLPS_019.32@73610",
+  "es": "Salón de belleza"
+ },
+ {
+  "id": "SLPS_019.32@7362C",
+  "es": "Escuela"
+ },
+ {
+  "id": "SLPS_019.32@73648",
+  "es": "Escuela"
+ },
+ {
+  "id": "SLPS_019.32@73664",
+  "es": "Museo"
+ },
+ {
+  "id": "SLPS_019.32@73680",
+  "es": "Ayuntamiento"
+ },
+ {
+  "id": "SLPS_019.32@7369C",
+  "es": "Mansión"
+ },
+ {
+  "id": "SLPS_019.32@736B8",
+  "es": "Banco"
+ },
+ {
+  "id": "SLPS_019.32@736D4",
+  "es": "Residencia"
+ },
+ {
+  "id": "SLPS_019.32@736F0",
+  "es": "Tienda de tazas"
+ },
+ {
+  "id": "SLPS_019.32@7370C",
+  "es": "Diseño de loza"
+ },
+ {
+  "id": "SLPS_019.32@73728",
+  "es": "Estudio textil"
+ },
+ {
+  "id": "SLPS_019.32@73744",
+  "es": "Curtiduría"
+ },
+ {
+  "id": "SLPS_019.32@73760",
+  "es": "Ferretería"
+ },
+ {
+  "id": "SLPS_019.32@7377C",
+  "es": "Mansión ferroviario"
+ },
+ {
+  "id": "SLPS_019.32@73798",
+  "es": "Sombrerería"
+ },
+ {
+  "id": "SLPS_019.32@737B4",
+  "es": "Sastrería"
+ },
+ {
+  "id": "SLPS_019.32@737D0",
+  "es": "Zapatería fina"
+ },
+ {
+  "id": "SLPS_019.32@737EC",
+  "es": "Relojería"
+ },
+ {
+  "id": "SLPS_019.32@73808",
+  "es": "Hotel"
+ },
+ {
+  "id": "SLPS_019.32@73824",
+  "es": "Mansión del barón"
+ },
+ {
+  "id": "SLPS_019.32@73840",
+  "es": "Teatro"
+ },
+ {
+  "id": "SLPS_019.32@7385C",
+  "es": "Biblioteca"
+ },
+ {
+  "id": "SLPS_019.32@73878",
+  "es": "Periódico"
+ },
+ {
+  "id": "SLPS_019.32@73894",
+  "es": "Restaurante"
+ },
+ {
+  "id": "SLPS_019.32@738B0",
+  "es": "Cuartel general"
+ },
+ {
+  "id": "SLPS_019.32@738CC",
+  "es": "Ómnibus"
+ },
+ {
+  "id": "SLPS_019.32@738E8",
+  "es": "Pisos"
+ },
+ {
+  "id": "SLPS_019.32@73904",
+  "es": "Pisos"
+ },
+ {
+  "id": "SLPS_019.32@73920",
+  "es": "Agencia empleo"
+ },
+ {
+  "id": "SLPS_019.32@7393C",
+  "es": "Torre de Londres"
+ },
+ {
+  "id": "SLPS_019.32@73958",
+  "es": "Casa carpintero"
+ },
+ {
+  "id": "SLPS_019.32@73974",
+  "es": "Cárcel"
+ },
+ {
+  "id": "SLPS_019.32@73990",
+  "es": "Antigüedades"
+ },
+ {
+  "id": "SLPS_019.32@739AC",
+  "es": "Óptica"
+ },
+ {
+  "id": "SLPS_019.32@739C8",
+  "es": "Residencia"
+ },
+ {
+  "id": "SLPS_019.32@739E4",
+  "es": "Barbería"
+ },
+ {
+  "id": "SLPS_019.32@73A00",
+  "es": "Capilla"
+ },
+ {
+  "id": "SLPS_019.32@73A1C",
+  "es": "Interior iglesia"
+ },
+ {
+  "id": "SLPS_019.32@73A38",
+  "es": "Central telefónica"
+ },
+ {
+  "id": "SLPS_019.32@73A54",
+  "es": "Hospital"
+ },
+ {
+  "id": "SLPS_019.32@73A70",
+  "es": "Piso del pintor"
+ },
+ {
+  "id": "SLPS_019.32@73A8C",
+  "es": "Parlamento"
+ },
+ {
+  "id": "SLPS_019.32@73AA8",
+  "es": "Librería"
+ },
+ {
+  "id": "SLPS_019.32@73AC4",
+  "es": "Posada"
+ },
+ {
+  "id": "SLPS_019.32@73AE0",
+  "es": "Casa huéspedes"
+ },
+ {
+  "id": "SLPS_019.32@73AFC",
+  "es": "Residencia"
+ },
+ {
+  "id": "SLPS_019.32@73B18",
+  "es": "Salón de té"
+ },
+ {
+  "id": "SLPS_019.32@73B34",
+  "es": "Pisos"
+ },
+ {
+  "id": "SLPS_019.32@73B50",
+  "es": "Ultramarinos"
+ },
+ {
+  "id": "SLPS_019.32@73B6C",
+  "es": "Comisaría"
+ },
+ {
+  "id": "SLPS_019.32@73B88",
+  "es": "Residencia"
+ },
+ {
+  "id": "SLPS_019.32@73BA4",
+  "es": "Casucha"
+ },
+ {
+  "id": "SLPS_019.32@73BC0",
+  "es": "Casucha"
+ },
+ {
+  "id": "SLPS_019.32@73BDC",
+  "es": "Casucha"
+ },
+ {
+  "id": "SLPS_019.32@73BF8",
+  "es": "Residencia"
+ },
+ {
+  "id": "SLPS_019.32@73C14",
+  "es": "Relojería"
+ },
+ {
+  "id": "SLPS_019.32@73C30",
+  "es": "Residencia"
+ },
+ {
+  "id": "SLPS_019.32@73C4C",
+  "es": "Residencia"
+ },
+ {
+  "id": "SLPS_019.32@73C68",
+  "es": "Residencia"
+ },
+ {
+  "id": "SLPS_019.32@73C84",
+  "es": "Casa de juego"
+ },
+ {
+  "id": "SLPS_019.32@73CA0",
+  "es": "Salón"
+ },
+ {
+  "id": "SLPS_019.32@73CBC",
+  "es": "Pub"
+ },
+ {
+  "id": "SLPS_019.32@73CD8",
+  "es": "Residencia"
+ },
+ {
+  "id": "SLPS_019.32@73CF4",
+  "es": "Residencia"
+ },
+ {
+  "id": "SLPS_019.32@73D10",
+  "es": "Cámara"
+ },
+ {
+  "id": "SLPS_019.32@73D2C",
+  "es": "Tienda de té"
+ },
+ {
+  "id": "SLPS_019.32@73D48",
+  "es": "Jabonería"
+ },
+ {
+  "id": "SLPS_019.32@73D64",
+  "es": "Licorería"
+ },
+ {
+  "id": "SLPS_019.32@73D80",
+  "es": "Alquiler barcas"
+ },
+ {
+  "id": "SLPS_019.32@73D9C",
+  "es": "Residencia"
+ },
+ {
+  "id": "SLPS_019.32@73DB8",
+  "es": "Piso inmigrantes"
+ },
+ {
+  "id": "SLPS_019.32@73DD4",
+  "es": "Residencia"
+ },
+ {
+  "id": "SLPS_019.32@73DF0",
+  "es": "Casa del escritor"
+ },
+ {
+  "id": "SLPS_019.32@73E0C",
+  "es": "Fábrica cerillas"
+ },
+ {
+  "id": "SLPS_019.32@73E28",
+  "es": "Pisos"
+ },
+ {
+  "id": "SLPS_019.32@73E44",
+  "es": "Pisos"
+ },
+ {
+  "id": "SLPS_019.32@73E60",
+  "es": "Pisos"
+ },
+ {
+  "id": "SLPS_019.32@73E7C",
+  "es": "Matadero"
+ },
+ {
+  "id": "SLPS_019.32@73E98",
+  "es": "Antigua fábrica"
+ },
+ {
+  "id": "SLPS_019.32@73EB4",
+  "es": "Fábrica de cola"
+ },
+ {
+  "id": "SLPS_019.32@73ED0",
+  "es": "Casas obreras"
+ },
+ {
+  "id": "SLPS_019.32@73EEC",
+  "es": "Residencia"
+ },
+ {
+  "id": "SLPS_019.32@73F08",
+  "es": "Casa huéspedes"
+ },
+ {
+  "id": "SLPS_019.32@73F24",
+  "es": "Plaza"
+ },
+ {
+  "id": "SLPS_019.32@73F40",
+  "es": "Plaza"
+ },
+ {
+  "id": "SLPS_019.32@73F5C",
+  "es": "Parque"
+ },
+ {
+  "id": "SLPS_019.32@73F78",
+  "es": "Jardín fuente"
+ },
+ {
+  "id": "SLPS_019.32@73F94",
+  "es": "Antigua fábrica"
+ },
+ {
+  "id": "SLPS_019.32@73FB0",
+  "es": "Parque"
+ }
+]

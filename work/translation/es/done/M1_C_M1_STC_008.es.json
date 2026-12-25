@@ -1,0 +1,322 @@
+[
+ {
+  "id": "M1#640",
+  "es": "¿Qué me pasa?"
+ },
+ {
+  "id": "M1#641",
+  "es": "¿Hans, una mujer? No, no hay forma"
+ },
+ {
+  "id": "M1#642",
+  "es": "de que eso sea posible."
+ },
+ {
+  "id": "M1#643",
+  "es": "¡Aaah! "
+ },
+ {
+  "id": "M1#644",
+  "es": "¡Llevo desconectado desde hoy!"
+ },
+ {
+  "id": "M1#645",
+  "es": "Soy Heinrich, soldado de la marina."
+ },
+ {
+  "id": "M1#646",
+  "es": "Vuelvo al cuartel tras la guardia del almacén."
+ },
+ {
+  "id": "M1#647",
+  "es": "¿Quieres alistarte, por lo que veo?"
+ },
+ {
+  "id": "M1#648",
+  "es": "Pues entonces tendrás que hablar"
+ },
+ {
+  "id": "M1#649",
+  "es": "con el comandante Thomas."
+ },
+ {
+  "id": "M1#650",
+  "es": "¡Me estoy volviendo loco!"
+ },
+ {
+  "id": "M1#651",
+  "es": "Este es el cuartel de la marina."
+ },
+ {
+  "id": "M1#652",
+  "es": "¿Necesitas algo?"
+ },
+ {
+  "id": "M1#653",
+  "es": "No puedo dejar entrar a un civil sin"
+ },
+ {
+  "id": "M1#654",
+  "es": "el permiso del comandante."
+ },
+ {
+  "id": "M1#655",
+  "es": "No dejamos de encontrarnos, tú y yo."
+ },
+ {
+  "id": "M1#656",
+  "es": "Aun así, ese Hans..."
+ },
+ {
+  "id": "M1#657",
+  "es": "Argh, me está volviendo loco."
+ },
+ {
+  "id": "M1#658",
+  "es": "No quieres alistarte, así que ¿por qué"
+ },
+ {
+  "id": "M1#659",
+  "es": "estás aquí?"
+ },
+ {
+  "id": "M1#660",
+  "es": "No me digas que tú también sientes curiosidad"
+ },
+ {
+  "id": "M1#661",
+  "es": "por Hans?"
+ },
+ {
+  "id": "M1#662",
+  "es": "¡Argh, me muero por saberlo!"
+ },
+ {
+  "id": "M1#663",
+  "es": "Oye, los civiles no pueden entrar así sin más."
+ },
+ {
+  "id": "M1#664",
+  "es": "Este es el arsenal de la marina."
+ },
+ {
+  "id": "M1#665",
+  "es": "Mi trabajo ahora mismo es vigilar el arsenal."
+ },
+ {
+  "id": "M1#666",
+  "es": "Si quieres alistarte,"
+ },
+ {
+  "id": "M1#667",
+  "es": "tienes que ir a la sede."
+ },
+ {
+  "id": "M1#668",
+  "es": "No deberías quedarte por aquí demasiado tiempo."
+ },
+ {
+  "id": "M1#669",
+  "es": "Podrían confundirte con un espía."
+ },
+ {
+  "id": "M1#670",
+  "es": "Comparto este puesto con un mercenario"
+ },
+ {
+  "id": "M1#671",
+  "es": "llamado Hans, que hace los otros turnos."
+ },
+ {
+  "id": "M1#672",
+  "es": "¿Has conocido alguna vez a Hans?"
+ },
+ {
+  "id": "M1#673",
+  "es": "<He conocido a Hans>"
+ },
+ {
+  "id": "M1#674",
+  "es": "<No he conocido a Hans>"
+ },
+ {
+  "id": "M1#675",
+  "es": "¿Qué opinas de Hans?"
+ },
+ {
+  "id": "M1#676",
+  "es": "Hans es un mercenario condecorado,"
+ },
+ {
+  "id": "M1#677",
+  "es": "pero con esa cara,"
+ },
+ {
+  "id": "M1#678",
+  "es": "y tan delgado, además..."
+ },
+ {
+  "id": "M1#679",
+  "es": "Nunca he visto a Hans fuera de uniforme,"
+ },
+ {
+  "id": "M1#680",
+  "es": "ni una sola vez. ¿Será que...?"
+ },
+ {
+  "id": "M1#681",
+  "es": "No, seguro que no."
+ },
+ {
+  "id": "M1#682",
+  "es": "Ya veo. Si no lo sabes, no importa."
+ },
+ {
+  "id": "M1#683",
+  "es": "Ah, eres tú."
+ },
+ {
+  "id": "M1#684",
+  "es": "Ahora que lo pienso, encontré un anillo aquí."
+ },
+ {
+  "id": "M1#685",
+  "es": "Últimamente, los únicos que hay por aquí"
+ },
+ {
+  "id": "M1#686",
+  "es": "somos yo, Hans y tú. Solo los tres."
+ },
+ {
+  "id": "M1#687",
+  "es": "¿Sabes de quién es?"
+ },
+ {
+  "id": "M1#688",
+  "es": "La verdad es que"
+ },
+ {
+  "id": "M1#689",
+  "es": " sí lo sé."
+ },
+ {
+  "id": "M1#690",
+  "es": "Permíteme quedármelo."
+ },
+ {
+  "id": "M1#691",
+  "es": "¿Así que era tuyo después de todo?"
+ },
+ {
+  "id": "M1#692",
+  "es": "Vaya, vaya, pillín guapo."
+ },
+ {
+  "id": "M1#693",
+  "es": "Le pregunté a Hans también, por si acaso,"
+ },
+ {
+  "id": "M1#694",
+  "es": "pero solo obtuve un \"no tengo ni idea\"..."
+ },
+ {
+  "id": "M1#695",
+  "es": "(Has recibido el \"Anillo de jade\".)"
+ },
+ {
+  "id": "M1#696",
+  "es": "Hacer guardia todo el día es aburrido,"
+ },
+ {
+  "id": "M1#697",
+  "es": "pero también es un deber en toda regla."
+ },
+ {
+  "id": "M1#698",
+  "es": "El otro día, cerca del cuartel, vi a una"
+ },
+ {
+  "id": "M1#699",
+  "es": "hermosa mujer alta."
+ },
+ {
+  "id": "M1#700",
+  "es": "Y me pareció que se parecía a Hans, lo juro."
+ },
+ {
+  "id": "M1#701",
+  "es": "Tengo que quitarme estas distracciones de la cabeza..."
+ },
+ {
+  "id": "M1#702",
+  "es": "Trabajo, trabajo... Bien."
+ },
+ {
+  "id": "M1#703",
+  "es": "Tú"
+ },
+ {
+  "id": "M1#704",
+  "es": " ¿Qué haces en un sitio así?"
+ },
+ {
+  "id": "M1#705",
+  "es": "¿Me estoy quedando medio dormido...?"
+ },
+ {
+  "id": "M1#706",
+  "es": "Te diré algo bueno."
+ },
+ {
+  "id": "M1#707",
+  "es": "¿Te has preguntado por Hans, verdad?"
+ },
+ {
+  "id": "M1#708",
+  "es": "Como sospechabas, es una mujer."
+ },
+ {
+  "id": "M1#709",
+  "es": "¡Qué! Seguro que..."
+ },
+ {
+  "id": "M1#710",
+  "es": "No, lo sabía..."
+ },
+ {
+  "id": "M1#711",
+  "es": "¡Esto es una locura! Si es un sueño, ¡despiértame!"
+ },
+ {
+  "id": "M1#712",
+  "es": "Además, "
+ },
+ {
+  "id": "M1#713",
+  "es": ", ¿qué haces?"
+ },
+ {
+  "id": "M1#714",
+  "es": "Ya puestos, ¿por qué no le pides matrimonio?"
+ },
+ {
+  "id": "M1#715",
+  "es": "Aunque esa mujer ya está en mis manos."
+ },
+ {
+  "id": "M1#716",
+  "es": "Ja ja ja, qué lástima."
+ },
+ {
+  "id": "M1#717",
+  "es": "No es un sueño."
+ },
+ {
+  "id": "M1#718",
+  "es": "Pero desde hoy serás un sonámbulo,"
+ },
+ {
+  "id": "M1#719",
+  "es": "vagando por las calles de noche."
+ }
+]

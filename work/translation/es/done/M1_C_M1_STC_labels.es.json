@@ -1,0 +1,562 @@
+[
+ {
+  "id": "M1/name0",
+  "es": "Johann"
+ },
+ {
+  "id": "M1/job0",
+  "es": "hijo de granjero"
+ },
+ {
+  "id": "M1/name1",
+  "es": "Richard"
+ },
+ {
+  "id": "M1/job1",
+  "es": "obrero de cristalería"
+ },
+ {
+  "id": "M1/name2",
+  "es": "Kurt"
+ },
+ {
+  "id": "M1/job2",
+  "es": "vendedor de mercado"
+ },
+ {
+  "id": "M1/name3",
+  "es": "Robert"
+ },
+ {
+  "id": "M1/job3",
+  "es": "oficial de derrota"
+ },
+ {
+  "id": "M1/name4",
+  "es": "Ludwig"
+ },
+ {
+  "id": "M1/job4",
+  "es": "hijo del alcalde"
+ },
+ {
+  "id": "M1/name5",
+  "es": "Anton"
+ },
+ {
+  "id": "M1/job5",
+  "es": "buscador de empleo"
+ },
+ {
+  "id": "M1/name6",
+  "es": "Heinrich"
+ },
+ {
+  "id": "M1/job6",
+  "es": "soldado de guardia"
+ },
+ {
+  "id": "M1/name7",
+  "es": "Werther"
+ },
+ {
+  "id": "M1/job7",
+  "es": "soldado"
+ },
+ {
+  "id": "M1/name8",
+  "es": "Bernhard"
+ },
+ {
+  "id": "M1/job8",
+  "es": "guardia de joyería"
+ },
+ {
+  "id": "M1/name9",
+  "es": "Michael"
+ },
+ {
+  "id": "M1/job9",
+  "es": "panadero Bekel"
+ },
+ {
+  "id": "M1/name10",
+  "es": "Paul"
+ },
+ {
+  "id": "M1/job10",
+  "es": "empleado de correos"
+ },
+ {
+  "id": "M1/name11",
+  "es": "Brome"
+ },
+ {
+  "id": "M1/job11",
+  "es": "viajero"
+ },
+ {
+  "id": "M1/name12",
+  "es": "Karl"
+ },
+ {
+  "id": "M1/job12",
+  "es": "agente de aduanas"
+ },
+ {
+  "id": "M1/name13",
+  "es": "Friedrich"
+ },
+ {
+  "id": "M1/job13",
+  "es": "mercenario naval"
+ },
+ {
+  "id": "M1/name14",
+  "es": "Jahn"
+ },
+ {
+  "id": "M1/job14",
+  "es": "dueño café Jahn"
+ },
+ {
+  "id": "M1/name15",
+  "es": "Klaus"
+ },
+ {
+  "id": "M1/job15",
+  "es": "guardacostas"
+ },
+ {
+  "id": "M1/name16",
+  "es": "Ernst"
+ },
+ {
+  "id": "M1/job16",
+  "es": "dueño de cuchillería"
+ },
+ {
+  "id": "M1/name17",
+  "es": "Zille"
+ },
+ {
+  "id": "M1/job17",
+  "es": "dueño de granja"
+ },
+ {
+  "id": "M1/name18",
+  "es": "Stuart"
+ },
+ {
+  "id": "M1/job18",
+  "es": "heredero Stanberg"
+ },
+ {
+  "id": "M1/name19",
+  "es": "Emil"
+ },
+ {
+  "id": "M1/job19",
+  "es": "comerciante de mercado"
+ },
+ {
+  "id": "M1/name20",
+  "es": "Eduard"
+ },
+ {
+  "id": "M1/job20",
+  "es": "borracho"
+ },
+ {
+  "id": "M1/name21",
+  "es": "Maitz"
+ },
+ {
+  "id": "M1/job21",
+  "es": "dueño Sanssouci"
+ },
+ {
+  "id": "M1/name22",
+  "es": "Thomas"
+ },
+ {
+  "id": "M1/job22",
+  "es": "comandante naval"
+ },
+ {
+  "id": "M1/name23",
+  "es": "Martin"
+ },
+ {
+  "id": "M1/job23",
+  "es": "funcionario municipal"
+ },
+ {
+  "id": "M1/name24",
+  "es": "Kürten"
+ },
+ {
+  "id": "M1/job24",
+  "es": "obrero de tintorería"
+ },
+ {
+  "id": "M1/name25",
+  "es": "Hermann"
+ },
+ {
+  "id": "M1/job25",
+  "es": "mercenario naval"
+ },
+ {
+  "id": "M1/name26",
+  "es": "Oskar"
+ },
+ {
+  "id": "M1/job26",
+  "es": "dueño de restaurante"
+ },
+ {
+  "id": "M1/name27",
+  "es": "Harry"
+ },
+ {
+  "id": "M1/job27",
+  "es": "guarda de almacén"
+ },
+ {
+  "id": "M1/name28",
+  "es": "Henri"
+ },
+ {
+  "id": "M1/job28",
+  "es": "guardabosques"
+ },
+ {
+  "id": "M1/name29",
+  "es": "Jade"
+ },
+ {
+  "id": "M1/job29",
+  "es": "dueño taberna naval"
+ },
+ {
+  "id": "M1/name30",
+  "es": "Schneider"
+ },
+ {
+  "id": "M1/job30",
+  "es": "médico"
+ },
+ {
+  "id": "M1/name31",
+  "es": "Rosso"
+ },
+ {
+  "id": "M1/job31",
+  "es": "posadero de marineros"
+ },
+ {
+  "id": "M1/name32",
+  "es": "Kröger"
+ },
+ {
+  "id": "M1/job32",
+  "es": "alcalde Calstatt"
+ },
+ {
+  "id": "M1/name33",
+  "es": "Leopold"
+ },
+ {
+  "id": "M1/job33",
+  "es": "gerente de Invos"
+ },
+ {
+  "id": "M1/name34",
+  "es": "Josef"
+ },
+ {
+  "id": "M1/job34",
+  "es": "conserje del salón"
+ },
+ {
+  "id": "M1/name35",
+  "es": "Wesseli"
+ },
+ {
+  "id": "M1/job35",
+  "es": "gerente de Wesseli"
+ },
+ {
+  "id": "M1/name36",
+  "es": "Stelan"
+ },
+ {
+  "id": "M1/job36",
+  "es": "capitán de barco"
+ },
+ {
+  "id": "M1/name37",
+  "es": "Meyer"
+ },
+ {
+  "id": "M1/job37",
+  "es": "director del teatro"
+ },
+ {
+  "id": "M1/name38",
+  "es": "Helmut"
+ },
+ {
+  "id": "M1/job38",
+  "es": "ebanista"
+ },
+ {
+  "id": "M1/name39",
+  "es": "Nikolaus"
+ },
+ {
+  "id": "M1/job39",
+  "es": "panadero de calidad"
+ },
+ {
+  "id": "M1/name40",
+  "es": "Wolf"
+ },
+ {
+  "id": "M1/job40",
+  "es": "soldado retirado"
+ },
+ {
+  "id": "M1/name41",
+  "es": "Dietrich"
+ },
+ {
+  "id": "M1/job41",
+  "es": "sepulturero"
+ },
+ {
+  "id": "M1/name42",
+  "es": "Rosner"
+ },
+ {
+  "id": "M1/job42",
+  "es": "comerciante"
+ },
+ {
+  "id": "M1/name43",
+  "es": "Dellwald"
+ },
+ {
+  "id": "M1/job43",
+  "es": "joyero"
+ },
+ {
+  "id": "M1/name44",
+  "es": "Evans"
+ },
+ {
+  "id": "M1/job44",
+  "es": "pastor"
+ },
+ {
+  "id": "M1/name45",
+  "es": "Lord Stanberg"
+ },
+ {
+  "id": "M1/job45",
+  "es": "cabeza Stanberg"
+ },
+ {
+  "id": "M1/name46",
+  "es": "Hugo"
+ },
+ {
+  "id": "M1/job46",
+  "es": "guardián del faro"
+ },
+ {
+  "id": "M1/name47",
+  "es": "Marie"
+ },
+ {
+  "id": "M1/job47",
+  "es": "niña"
+ },
+ {
+  "id": "M1/name48",
+  "es": "Helene"
+ },
+ {
+  "id": "M1/job48",
+  "es": "modista"
+ },
+ {
+  "id": "M1/name49",
+  "es": "Cheryl"
+ },
+ {
+  "id": "M1/job49",
+  "es": "nieta del panadero"
+ },
+ {
+  "id": "M1/name50",
+  "es": "Therese"
+ },
+ {
+  "id": "M1/job50",
+  "es": "mujer enferma"
+ },
+ {
+  "id": "M1/name51",
+  "es": "Luisa"
+ },
+ {
+  "id": "M1/job51",
+  "es": "criada"
+ },
+ {
+  "id": "M1/name52",
+  "es": "Margarete"
+ },
+ {
+  "id": "M1/job52",
+  "es": "vendedor de mercado"
+ },
+ {
+  "id": "M1/name53",
+  "es": "Romy"
+ },
+ {
+  "id": "M1/job53",
+  "es": "florista"
+ },
+ {
+  "id": "M1/name54",
+  "es": "Anna"
+ },
+ {
+  "id": "M1/job54",
+  "es": "tendera"
+ },
+ {
+  "id": "M1/name55",
+  "es": "Alisa"
+ },
+ {
+  "id": "M1/job55",
+  "es": "camarera"
+ },
+ {
+  "id": "M1/name56",
+  "es": "Hans"
+ },
+ {
+  "id": "M1/job56",
+  "es": "mercenario naval"
+ },
+ {
+  "id": "M1/name57",
+  "es": "Marlene"
+ },
+ {
+  "id": "M1/job57",
+  "es": "dependienta"
+ },
+ {
+  "id": "M1/name58",
+  "es": "Christine"
+ },
+ {
+  "id": "M1/job58",
+  "es": "dependienta perfumería"
+ },
+ {
+  "id": "M1/name59",
+  "es": "Mrs. Klaus"
+ },
+ {
+  "id": "M1/job59",
+  "es": "esposa del funcionario"
+ },
+ {
+  "id": "M1/name60",
+  "es": "Lily"
+ },
+ {
+  "id": "M1/job60",
+  "es": "esperando al amado"
+ },
+ {
+  "id": "M1/name61",
+  "es": "Mrs. Zille"
+ },
+ {
+  "id": "M1/job61",
+  "es": "esposa del granjero"
+ },
+ {
+  "id": "M1/name62",
+  "es": "Lotte"
+ },
+ {
+  "id": "M1/job62",
+  "es": "costurera"
+ },
+ {
+  "id": "M1/name63",
+  "es": "Dehmel"
+ },
+ {
+  "id": "M1/job63",
+  "es": "cantante de ópera"
+ },
+ {
+  "id": "M1/name64",
+  "es": "Emma"
+ },
+ {
+  "id": "M1/job64",
+  "es": "maestra"
+ },
+ {
+  "id": "M1/name65",
+  "es": "Mrs. Wesseli"
+ },
+ {
+  "id": "M1/job65",
+  "es": "esposa del comerciante"
+ },
+ {
+  "id": "M1/name66",
+  "es": "Mrs. Lenya"
+ },
+ {
+  "id": "M1/job66",
+  "es": "esperando al marido"
+ },
+ {
+  "id": "M1/name67",
+  "es": "Mrs. Wiene"
+ },
+ {
+  "id": "M1/job67",
+  "es": "esposa del posadero"
+ },
+ {
+  "id": "M1/name68",
+  "es": "Mrs. Stanberg"
+ },
+ {
+  "id": "M1/job68",
+  "es": "viuda Stanberg"
+ },
+ {
+  "id": "M1/name69",
+  "es": "Mrs. Schneider"
+ },
+ {
+  "id": "M1/job69",
+  "es": "esposa del médico"
+ }
+]
